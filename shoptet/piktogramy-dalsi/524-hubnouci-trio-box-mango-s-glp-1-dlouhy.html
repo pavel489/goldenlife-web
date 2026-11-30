@@ -676,3 +676,25 @@ document.querySelectorAll('.btn2').forEach(btn2 => {
   if (holder) { obs.observe(holder, { childList: true, subtree: true, characterData: true }); }
 })();</script>
                             
+<script>(function () {
+    const newImage = 'https://www.golden-life.cz/user/documents/upload/Produkty_influ/Alice_Bendova_collagen_mango_box.png';
+
+    function replaceAliceBanner() {
+        document.querySelectorAll('img[alt="Recenze Alice Bendová"]').forEach(function(img) {
+            if (img.src !== newImage) {
+                img.src = newImage;
+                img.removeAttribute('srcset');
+                img.removeAttribute('data-srcset');
+                img.setAttribute('data-src', newImage);
+            }
+        });
+    }
+
+    replaceAliceBanner();
+
+    const observer = new MutationObserver(replaceAliceBanner);
+    observer.observe(document.body, {
+        childList: true,
+        subtree: true
+    });
+})();</script>

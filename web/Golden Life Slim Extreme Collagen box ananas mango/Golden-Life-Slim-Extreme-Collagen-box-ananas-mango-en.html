@@ -391,3 +391,26 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 window.addEventListener('pagehide',function(){observer.disconnect();},{once:true});schedule();
 })();</script>
 <script>(function(){'use strict';var root=document.querySelector('#special-popis[data-gl-product-id="464"]');if(!root||root.dataset.glDialogsReady)return;root.dataset.glDialogsReady='true';var active=null,origin=null;var modals=Array.from(root.querySelectorAll('.latky-modal'));modals.forEach(function(m,i){var box=m.querySelector('.latky-modal-box'),h=box.querySelector('h4');h.id=h.id||'gl-464-dialog-title-'+i;box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-labelledby',h.id);box.tabIndex=-1;m.setAttribute('aria-hidden','true');});root.querySelectorAll('.latky-plus').forEach(function(a){a.setAttribute('aria-controls',a.hash.slice(1));a.setAttribute('aria-expanded','false');a.setAttribute('aria-haspopup','dialog');});function update(){var next=modals.find(function(m){return '#'+m.id===location.hash;})||null;if(active&&active!==next){active.setAttribute('aria-hidden','true');if(origin)origin.focus({preventScroll:true});}active=next;root.querySelectorAll('.latky-plus').forEach(function(a){a.setAttribute('aria-expanded',String(!!active&&a.hash==='#'+active.id));});if(active){active.setAttribute('aria-hidden','false');active.querySelector('.latky-modal-close').focus({preventScroll:true});}}root.addEventListener('click',function(e){var a=e.target.closest('.latky-plus');if(a)origin=a;});window.addEventListener('hashchange',update);document.addEventListener('keydown',function(e){if(!active)return;if(e.key==='Escape'){e.preventDefault();location.hash='latky';}if(e.key==='Tab'){var focusable=Array.from(active.querySelectorAll('a[href],button,[tabindex="0"]')).filter(function(el){return !el.classList.contains('latky-modal-backdrop');});var first=focusable[0],last=focusable[focusable.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}}});update();})();</script>
+
+<script>(function () {
+    const newImage = 'https://www.golden-life.cz/user/documents/upload/Produkty_influ/Alice_Bendova_collagen_mango_box.png';
+
+    function replaceAliceBanner() {
+        document.querySelectorAll('img[alt="Review - Alice Bendová"]').forEach(function(img) {
+            if (img.src !== newImage) {
+                img.src = newImage;
+                img.removeAttribute('srcset');
+                img.removeAttribute('data-srcset');
+                img.setAttribute('data-src', newImage);
+            }
+        });
+    }
+
+    replaceAliceBanner();
+
+    const observer = new MutationObserver(replaceAliceBanner);
+    observer.observe(document.body, {
+        childList: true,
+        subtree: true
+    });
+})();</script>

@@ -969,3 +969,25 @@ document.addEventListener('click', async e => {
 })();</script>
 </p>
                             
+<script>(function () {
+    const newImage = 'https://www.golden-life.cz/user/documents/upload/Produkty_influ/Alice_Bendova_glp1.png';
+
+    function replaceAliceBanner() {
+        document.querySelectorAll('img[alt="Recenze Alice Bendová"]').forEach(function(img) {
+            if (img.src !== newImage) {
+                img.src = newImage;
+                img.removeAttribute('srcset');
+                img.removeAttribute('data-srcset');
+                img.setAttribute('data-src', newImage);
+            }
+        });
+    }
+
+    replaceAliceBanner();
+
+    const observer = new MutationObserver(replaceAliceBanner);
+    observer.observe(document.body, {
+        childList: true,
+        subtree: true
+    });
+})();</script>
