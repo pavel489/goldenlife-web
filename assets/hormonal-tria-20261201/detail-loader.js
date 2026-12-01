@@ -38,6 +38,12 @@ function a(e,t){return n(e)||r(e,t)||o(e,t)||i()}function o(e,n){if(e){if(typeof
       if (u.protocol !== 'https:' || u.username || u.password) return '';
       if (allowedOrigins.has(u.origin) && /^\/(user|cms\/img)\//.test(u.pathname)) return u.href;
       if (u.hostname === 'cdn.myshoptet.com' && /^\/(usr\/www\.golden-life\.cz\/|prj\/dist\/master\/cms\/img\/)/.test(u.pathname)) return u.href;
+      // Canonical product photographs are also pinned in the company's own repository.
+      // Keep mutable branches, unrelated repositories and non-raster files disallowed.
+      if (!u.search && !u.hash && (
+        (u.origin === 'https://raw.githubusercontent.com' && /^\/pavel489\/goldenlife-web\/[a-f0-9]{40}\/assets\/[A-Za-z0-9_./%-]+\.(?:png|jpe?g|webp|gif)$/i.test(u.pathname)) ||
+        (u.origin === 'https://cdn.jsdelivr.net' && /^\/gh\/pavel489\/goldenlife-web@[a-f0-9]{40}\/assets\/[A-Za-z0-9_./%-]+\.(?:png|jpe?g|webp|gif)$/i.test(u.pathname))
+      )) return u.href;
     } catch (_) {} return '';
   }
   // Only the source's approved CSS dependencies are fetched, never arbitrary head styles.
