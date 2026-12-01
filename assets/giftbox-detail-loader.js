@@ -38,15 +38,31 @@ function a(e,t){return n(e)||r(e,t)||o(e,t)||i()}function o(e,n){if(e){if(typeof
       if (u.protocol !== 'https:' || u.username || u.password) return '';
       if (allowedOrigins.has(u.origin) && /^\/(user|cms\/img)\//.test(u.pathname)) return u.href;
       if (u.hostname === 'cdn.myshoptet.com' && /^\/(usr\/www\.golden-life\.cz\/|prj\/dist\/master\/cms\/img\/)/.test(u.pathname)) return u.href;
+      // Canonical product photographs are also pinned in the company's own repository.
+      // Keep mutable branches, unrelated repositories and non-raster files disallowed.
+      if (!u.search && !u.hash && (
+        (u.origin === 'https://raw.githubusercontent.com' && /^\/pavel489\/goldenlife-web\/[a-f0-9]{40}\/assets\/[A-Za-z0-9_./%-]+\.(?:png|jpe?g|webp|gif)$/i.test(u.pathname)) ||
+        (u.origin === 'https://cdn.jsdelivr.net' && /^\/gh\/pavel489\/goldenlife-web@[a-f0-9]{40}\/assets\/[A-Za-z0-9_./%-]+\.(?:png|jpe?g|webp|gif)$/i.test(u.pathname))
+      )) return u.href;
     } catch (_) {} return '';
   }
   // Only the source's approved CSS dependencies are fetched, never arbitrary head styles.
   const cssCache = new Map();
   const brandCSS = new Set(['UFIRST10.css','ufirst-produkt.css','all-in-one.css','UFIRST-PATCH.css']);
+  // Exact dependencies verified from the 61 audited product sources; no wildcard paths.
+  const additionalSourceCSS = new Set([
+    "https://cdn.jsdelivr.net/gh/pavel489/goldenlife-web@b9b07441a42e99d3a1c83fe00226872fa58a7882/assets/banners/woman-hormonal-balance-20261124/woman-hormonal-banner.css",
+    "https://www.golden-life.cz/user/documents/upload/css/golden-life-barvy-slim-extreme-collagen-box-ananas.css",
+    "https://www.golden-life.cz/user/documents/upload/css/golden-life-cta-native-v2.css?v=bubble-2",
+    "https://www.golden-life.cz/user/documents/upload/css/golden-life-mango-box-web-v2.css?v=1",
+    "https://www.golden-life.cz/user/documents/upload/css/golden-life-woman-hormonal-balance.css?v=20261124-css1",
+    "https://www.golden-life.cz/user/documents/upload/hb-html-banner-v6.css",
+  ]);
   function cssURL(value, base) {
     const u = new URL(value, base);
     if (u.protocol !== 'https:' || u.username || u.password) throw new Error('source-css-url');
     if (allowedOrigins.has(u.origin) && u.pathname.startsWith('/user/documents/upload/UFIRST/') && brandCSS.has(u.pathname.slice('/user/documents/upload/UFIRST/'.length))) return u.href;
+    if (additionalSourceCSS.has(u.href)) return u.href;
     // Golden Life core descriptions use this exact, verified canonical dependency.
     if (allowedOrigins.has(u.origin) && ['/user/documents/upload/css/golden-life-produkt.css','/user/documents/upload/css/golden-life-barvy-slim-glp-1-activator.css'].includes(u.pathname) && !u.search) return u.href;
     if (u.origin === 'https://fonts.googleapis.com' && u.pathname === '/css2' && u.searchParams.getAll('family').every(f => /^(Inter|Material Symbols Outlined)(:|$)/.test(f)) && u.searchParams.has('family')) return u.href;
