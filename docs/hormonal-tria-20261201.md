@@ -1,5 +1,18 @@
 # Hormonal GLP-1 Trio a Hormonal Sleep Trio — nové návrhy
 
+## Aktuální revize 2 — prodejnější texty a krátké piktogramy
+- Ze zákaznických dlouhých popisů byl na přímou žádost odstraněn samostatný blok „Než začneš produkty kombinovat“. V krátkých popisech bylo odstraněno vlastní redakční poučení o kombinaci; standardní poučení o doplňku stravy zůstává.
+- Nové prodejní úvody staví na osobním rituálu, skutečné podobě produktu a třech plných baleních. GLP-1: „Berberin přes den. Višňový rituál na večer.“ Sleep: „Udělej si z večera chvíli pro sebe.“ CTA: „Prohlédnout celé trio“. Nejsou přidané slevy, recenze ani zdravotní/slimming výsledky.
+- Oba krátké popisy mají jako aktuální referenční Hormonal Trio řadu pěti bezrámových piktogramů, oddělovací linku a ikony balení/dávky u všech tří položek. Motivy jsou pravé ze stávající rodiny; význam nových popisků je věcný a rituálový, ne převzaté neschválené účinky. Na každé krátké stránce je 5 hlavních a 9 malých metadata ikon.
+- Před úpravou byly přes Composio znovu načteny přesná pracovní větev i současný main. Z referencí byly skutečně přečteny aktuální krátké popisy Hormonal Trio a Woman Hormonal balance. Piktogramová forma se z nich přebírá, historická zdravotní tvrzení nikoli.
+- Fotografie, pořadí a identita složek, původní reader, nativní nákupní skript a povinná patička zůstaly zachované. Nezměnily se podrobné zdrojové popisy či jejich individuální omezení. Nejde o odborné potvrzení společného užívání, nové zdravotní schválení ani nasazení do Shoptetu; dřívější interní výhrady níže stále platí.
+- Ověření revize: 16 layoutů 320/390/768/1280 px, 12 otevření kanonických detailů, krátký desktop host 540px, pět ikon v jedné řadě, načtení všech hlavních obrázků/ikon, žádný horizontální přetok/duplicitní ID/JS chyba. Offline náhled: 10 opakovaných přepnutí, bez externího požadavku. Zdroje detailů jsou uložené veřejné snapshoty, nikoli nově uložený Shoptet produkt. Fotografie a screenshoty finální revize skutečně vizuálně zkontrolovány.
+- Produkční soubory mají nový neměnný CSS pin `tria-v2.css`; sdílené CSS ani reader se nepřepisují. Pracuje se dále ve stejné větvi, bez změny main/CMS.
+- Zpracování GPT-6.1-Sol, Python/BeautifulSoup a Chromium/Playwright. Beze změny fotografií a bez placené obrazové generace; modelové/connectorové náklady nejsou vyčíslené. Interní QA není důkaz zvýšení prodejů.
+
+**Starší část níže popisuje původní návrh V1; popis zákaznického layoutu je nahrazen touto revizí.**
+
+
 ## Rozsah
 Připravené nové CZ dlouhé a krátké popisy ve vlastní pracovní větvi. Původní Hormonal Trio, Hormonal Duo, ostatní produkty, společné CSS a sdílený reader se nemění. Do Shoptetu se neukládalo. Nejde o nový tiskový obal ani nově fotografovaný kompletní set: hero přehled obsahuje pravé fotografie jednotlivých produktů, což je uvedeno i v popisu.
 

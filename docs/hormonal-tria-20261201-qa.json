@@ -1,30 +1,12 @@
 {
-  "base": "e840ddbec283409bf5ac5972f5ef528ba5b4a84a",
-  "assets": "7d4af16884c373395d1a281a8ea8b8748de2c075",
+  "revision": 2,
+  "source_head": "9f739d0d0483982a6ec86e8925fa4f6b0290314c",
+  "asset_commit": "7d4af16884c373395d1a281a8ea8b8748de2c075",
+  "css_commit": "b19176f0ae12f4e4560ab1cd814f849d1f1d76fe",
   "layouts": 16,
   "detail_openings": 12,
   "offline_cases": 10,
   "offline_external_requests": [],
-  "cms_modified": false,
-  "native_bundle_ids": null,
-  "files": [
-    {
-      "path": "web/Golden Life Hormonal GLP-1 Trio/hormonal-glp-1-trio-cz.html",
-      "sha256": "a3354addcc6a37f56e45b22821bcd4053d0988b021ecbe1e666bee173819f571"
-    },
-    {
-      "path": "web/Golden Life Hormonal GLP-1 Trio/maly/hormonal-glp-1-trio-maly-cz.html",
-      "sha256": "2a1324c14a15eac519911853a373eebb0a50b4607afc00cc6e33e51415e30b75"
-    },
-    {
-      "path": "web/Golden Life Hormonal Sleep Trio/hormonal-sleep-trio-cz.html",
-      "sha256": "1dbe8b9c611ae2ba8cb44af7bee30386a1c9fd6190b1e85630468090eabd97f8"
-    },
-    {
-      "path": "web/Golden Life Hormonal Sleep Trio/maly/hormonal-sleep-trio-maly-cz.html",
-      "sha256": "2a15395e1bbaa9f9ec545ce7938fbf6e1681843b0bd4f9728fef343b65b197c3"
-    }
-  ],
   "checks": [
     {
       "key": "glp1",
@@ -99,7 +81,7 @@
         "broken": [],
         "duplicateIds": [],
         "rootVisible": true,
-        "images": 0,
+        "images": 14,
         "primary": "#62388e",
         "cartActions": 0
       },
@@ -115,7 +97,7 @@
         "broken": [],
         "duplicateIds": [],
         "rootVisible": true,
-        "images": 0,
+        "images": 14,
         "primary": "#62388e",
         "cartActions": 0
       },
@@ -131,7 +113,7 @@
         "broken": [],
         "duplicateIds": [],
         "rootVisible": true,
-        "images": 0,
+        "images": 14,
         "primary": "#62388e",
         "cartActions": 0
       },
@@ -147,7 +129,7 @@
         "broken": [],
         "duplicateIds": [],
         "rootVisible": true,
-        "images": 0,
+        "images": 14,
         "primary": "#62388e",
         "cartActions": 0
       },
@@ -227,7 +209,7 @@
         "broken": [],
         "duplicateIds": [],
         "rootVisible": true,
-        "images": 0,
+        "images": 14,
         "primary": "#8a6800",
         "cartActions": 0
       },
@@ -243,7 +225,7 @@
         "broken": [],
         "duplicateIds": [],
         "rootVisible": true,
-        "images": 0,
+        "images": 14,
         "primary": "#8a6800",
         "cartActions": 0
       },
@@ -259,7 +241,7 @@
         "broken": [],
         "duplicateIds": [],
         "rootVisible": true,
-        "images": 0,
+        "images": 14,
         "primary": "#8a6800",
         "cartActions": 0
       },
@@ -275,7 +257,7 @@
         "broken": [],
         "duplicateIds": [],
         "rootVisible": true,
-        "images": 0,
+        "images": 14,
         "primary": "#8a6800",
         "cartActions": 0
       },
@@ -441,67 +423,33 @@
       }
     }
   ],
-  "public_assets": [
+  "removed_combination_panel": true,
+  "short_icons_per_page": 5,
+  "short_metadata_icons_per_page": 9,
+  "unchanged_photographs_reader_and_source_ids": true,
+  "cms_modified": false,
+  "native_bundle_ids": null,
+  "files": [
     {
-      "path": "assets/hormonal-tria-20261201/sleep.png",
-      "url": "https://raw.githubusercontent.com/pavel489/goldenlife-web/7d4af16884c373395d1a281a8ea8b8748de2c075/assets/hormonal-tria-20261201/sleep.png",
-      "http": 200,
-      "mime": "image/png",
-      "bytes_match": true
+      "path": "web/Golden Life Hormonal GLP-1 Trio/hormonal-glp-1-trio-cz.html",
+      "sha256": "174db3fa26e82eae2bb6818f0669616ef8a13d7ba4804bd6e728e807db67291a"
     },
     {
-      "path": "assets/hormonal-tria-20261201/drink.png",
-      "url": "https://raw.githubusercontent.com/pavel489/goldenlife-web/7d4af16884c373395d1a281a8ea8b8748de2c075/assets/hormonal-tria-20261201/drink.png",
-      "http": 200,
-      "mime": "image/png",
-      "bytes_match": true
+      "path": "web/Golden Life Hormonal GLP-1 Trio/maly/hormonal-glp-1-trio-maly-cz.html",
+      "sha256": "c589a713b3cb14c3752c8b48c4e47cc7f4ed00b2d0f36efacc27461c88f93f70"
     },
     {
-      "path": "assets/hormonal-tria-20261201/tria.css",
-      "url": "https://cdn.jsdelivr.net/gh/pavel489/goldenlife-web@7d4af16884c373395d1a281a8ea8b8748de2c075/assets/hormonal-tria-20261201/tria.css",
-      "http": 200,
-      "mime": "text/css; charset=utf-8",
-      "bytes_match": true
+      "path": "web/Golden Life Hormonal Sleep Trio/hormonal-sleep-trio-cz.html",
+      "sha256": "80a1eeff26ef3a216f11f97d60c81d0c7cdbe7bf675c6a78711e424a8353859c"
     },
     {
-      "path": "assets/hormonal-tria-20261201/woman.png",
-      "url": "https://raw.githubusercontent.com/pavel489/goldenlife-web/7d4af16884c373395d1a281a8ea8b8748de2c075/assets/hormonal-tria-20261201/woman.png",
-      "http": 200,
-      "mime": "image/png",
-      "bytes_match": true
-    },
-    {
-      "path": "assets/hormonal-tria-20261201/detail-loader.js",
-      "url": "https://cdn.jsdelivr.net/gh/pavel489/goldenlife-web@7d4af16884c373395d1a281a8ea8b8748de2c075/assets/hormonal-tria-20261201/detail-loader.js",
-      "http": 200,
-      "mime": "application/javascript; charset=utf-8",
-      "bytes_match": true
-    },
-    {
-      "path": "assets/hormonal-tria-20261201/activator.png",
-      "url": "https://raw.githubusercontent.com/pavel489/goldenlife-web/7d4af16884c373395d1a281a8ea8b8748de2c075/assets/hormonal-tria-20261201/activator.png",
-      "http": 200,
-      "mime": "image/png",
-      "bytes_match": true
+      "path": "web/Golden Life Hormonal Sleep Trio/maly/hormonal-sleep-trio-maly-cz.html",
+      "sha256": "af18e4e9f4629a6d300f8e81e59542efb2545ebafe83c9279785b90dd1af5b62"
     }
   ],
-  "limitations": [
-    "Isolated fixtures and captured canonical source descriptions, not saved new Shoptet products",
-    "No checkout, physical-device Safari or safe-combination approval",
-    "Source fonts and historical packaging claims are not approved by these tests"
-  ],
-  "negative_tests": [
-    {
-      "mode": "identity-retry",
-      "pass": true,
-      "events": []
-    },
-    {
-      "mode": "cdn-fallback",
-      "pass": true,
-      "events": [
-        "cdn-blocked"
-      ]
-    }
+  "limits": [
+    "Snapshot-based fixture QA, not new saved live SKUs",
+    "No clinical approval of combined use or historical claims",
+    "No measured conversion improvement"
   ]
 }
