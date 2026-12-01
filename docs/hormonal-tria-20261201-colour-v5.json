@@ -1,0 +1,155 @@
+{
+  "revision": 5,
+  "source_head": "96a3ed95170eb54550298662ca747655d203b672",
+  "reference": {
+    "path": "user/documents/upload/css/golden-life-barvy-hormonal-trio.css",
+    "main_sha": "e840ddbec283409bf5ac5972f5ef528ba5b4a84a",
+    "blob": "98372aa2ab2c64ba1a54f205679a854c08fa3c78",
+    "palette": {
+      "--gl-color-primary": "#761232",
+      "--gl-color-primary-hover": "#5c0e27",
+      "--gl-color-primary-rgb": "118,18,50",
+      "--gl-color-bg-light": "#fbeef1",
+      "--gl-color-bg-light-rgb": "251,238,241",
+      "--gl-color-table-bg": "#f3d9e0",
+      "--gl-box-ink": "#761232",
+      "--gl-box-line": "#f3d9e0",
+      "--gl-color-table-border": "#5c0e27",
+      "--gl-trio-accent": "#761232"
+    }
+  },
+  "css_url": "https://cdn.jsdelivr.net/gh/pavel489/goldenlife-web@7ecbfa60d92bbd89d4defba73cf50a6880d6375e/assets/hormonal-tria-20261201/tria-v5-bordo.css",
+  "colour_token_changes": [
+    {
+      "selector": "[data-gl-trio]",
+      "property": "--gl-color-primary",
+      "old": "#62388e",
+      "new": "#761232"
+    },
+    {
+      "selector": "[data-gl-trio]",
+      "property": "--gl-color-primary-hover",
+      "old": "#4c286f",
+      "new": "#5c0e27"
+    },
+    {
+      "selector": "[data-gl-trio]",
+      "property": "--gl-color-primary-rgb",
+      "old": "98,56,142",
+      "new": "118,18,50"
+    },
+    {
+      "selector": "[data-gl-trio]",
+      "property": "--gl-color-bg-light",
+      "old": "#f5eef8",
+      "new": "#fbeef1"
+    },
+    {
+      "selector": "[data-gl-trio]",
+      "property": "--gl-color-bg-light-rgb",
+      "old": "245,238,248",
+      "new": "251,238,241"
+    },
+    {
+      "selector": "[data-gl-trio]",
+      "property": "--gl-box-ink",
+      "old": "#62388e",
+      "new": "#761232"
+    },
+    {
+      "selector": "[data-gl-trio]",
+      "property": "--gl-box-line",
+      "old": "#decee8",
+      "new": "#f3d9e0"
+    },
+    {
+      "selector": "[data-gl-trio]",
+      "property": "--gl-color-table-border",
+      "old": "#decee8",
+      "new": "#5c0e27"
+    },
+    {
+      "selector": "[data-gl-trio]",
+      "property": "--gl-trio-accent",
+      "old": "#98539c",
+      "new": "#761232"
+    },
+    {
+      "selector": "[data-gl-trio=\"sleep\"]",
+      "property": "--gl-color-primary",
+      "old": "#8a6800",
+      "new": "#761232"
+    },
+    {
+      "selector": "[data-gl-trio=\"sleep\"]",
+      "property": "--gl-color-primary-hover",
+      "old": "#715500",
+      "new": "#5c0e27"
+    },
+    {
+      "selector": "[data-gl-trio=\"sleep\"]",
+      "property": "--gl-color-primary-rgb",
+      "old": "138,104,0",
+      "new": "118,18,50"
+    },
+    {
+      "selector": "[data-gl-trio=\"sleep\"]",
+      "property": "--gl-color-bg-light",
+      "old": "#fffbef",
+      "new": "#fbeef1"
+    },
+    {
+      "selector": "[data-gl-trio=\"sleep\"]",
+      "property": "--gl-color-bg-light-rgb",
+      "old": "255,251,239",
+      "new": "251,238,241"
+    },
+    {
+      "selector": "[data-gl-trio=\"sleep\"]",
+      "property": "--gl-box-ink",
+      "old": "#715500",
+      "new": "#761232"
+    },
+    {
+      "selector": "[data-gl-trio=\"sleep\"]",
+      "property": "--gl-box-line",
+      "old": "#e7d9a8",
+      "new": "#f3d9e0"
+    },
+    {
+      "selector": "[data-gl-trio=\"sleep\"]",
+      "property": "--gl-trio-accent",
+      "old": "#d49f00",
+      "new": "#761232"
+    }
+  ],
+  "html_changes": [
+    {
+      "path": "web/Golden Life Hormonal GLP-1 Trio/hormonal-glp-1-trio-cz.html",
+      "old_css_url": "https://cdn.jsdelivr.net/gh/pavel489/goldenlife-web@ae2d92dec63e1f7852fc4872e1834d9435eef478/assets/hormonal-tria-20261201/tria-v3.css",
+      "only_css_import_changed": true,
+      "source_sha256": "57775051ad5448bb84b38b179cf320527a81f02e2a57ed5e01b37ad998fc832c"
+    },
+    {
+      "path": "web/Golden Life Hormonal GLP-1 Trio/maly/hormonal-glp-1-trio-maly-cz.html",
+      "old_css_url": "https://cdn.jsdelivr.net/gh/pavel489/goldenlife-web@b19176f0ae12f4e4560ab1cd814f849d1f1d76fe/assets/hormonal-tria-20261201/tria-v2.css",
+      "only_css_import_changed": true,
+      "source_sha256": "c589a713b3cb14c3752c8b48c4e47cc7f4ed00b2d0f36efacc27461c88f93f70"
+    },
+    {
+      "path": "web/Golden Life Hormonal Sleep Trio/hormonal-sleep-trio-cz.html",
+      "old_css_url": "https://cdn.jsdelivr.net/gh/pavel489/goldenlife-web@ae2d92dec63e1f7852fc4872e1834d9435eef478/assets/hormonal-tria-20261201/tria-v3.css",
+      "only_css_import_changed": true,
+      "source_sha256": "c82653992a3c3c734a1a5fff15e05893d30eea4791f2adb8067815a8a25061c5"
+    },
+    {
+      "path": "web/Golden Life Hormonal Sleep Trio/maly/hormonal-sleep-trio-maly-cz.html",
+      "old_css_url": "https://cdn.jsdelivr.net/gh/pavel489/goldenlife-web@b19176f0ae12f4e4560ab1cd814f849d1f1d76fe/assets/hormonal-tria-20261201/tria-v2.css",
+      "only_css_import_changed": true,
+      "source_sha256": "af18e4e9f4629a6d300f8e81e59542efb2545ebafe83c9279785b90dd1af5b62"
+    }
+  ],
+  "all_four_fragments_only_css_url_changed": true,
+  "text_photographs_layout_scripts_preserved": true,
+  "cms_modified": false
+}

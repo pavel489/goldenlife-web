@@ -1,5 +1,17 @@
 # Hormonal GLP-1 Trio a Hormonal Sleep Trio — nové návrhy
 
+## Aktuální revize 5 — oba balíčky v bordové řadě
+Hormonal GLP-1 Trio i Hormonal Sleep Trio mají v dlouhém i krátkém popisu společnou bordovou paletu existující řady Hormonal. Převzaté přesné tokeny z `user/documents/upload/css/golden-life-barvy-hormonal-trio.css`: hlavní #761232, tmavá #5c0e27, světlá #fbeef1 a jemná #f3d9e0. Reference je zaznamenaná s přesným main SHA a Git blobem v `hormonal-tria-20261201-colour-v5.json`.
+
+Změna se týká pouze barev nadpisů, CTA, odkazů, piktogramů, linek a jemných podkladů. Texty včetně prodejní revize 4, fotografie, potisky obalů, rozložení, dávkování i skripty zůstávají beze změny. HTML se liší pouze URL nového připnutého CSS; po vrácení URL jsou všechny čtyři soubory byteově shodné se zdrojovou revizí. Stávající společná CSS a starší palety nejsou přepisovány. Podrobnosti samostatných produktů si zachovávají vlastní kanonický vzhled.
+
+Ověření přesných vypočtených barev, viditelnosti a původních fotografií ve 16 kombinacích popisu/produktu/šířky 320,390,768,1280; 12 otevření a zavření kanonických detailů. Offline náhled: 10 opakovaných přepnutí, nulové externí požadavky a JS chyby. Desktopový přehled a mobilní krátký popis vizuálně zkontrolovány. Připnuté veřejné CSS HTTP200 a byteová shoda. Testy v izolovaných Chromium fixtures nejsou nasazení do Shoptetu ani test fyzického telefonu.
+
+Zdroje: aktuální pracovní větev, existující Hormonal paleta, brand/RULES.md a pracovní visual-identity.md. Zpracování GPT-6.1-Sol, Python a Chromium/Playwright. Nová placená obrazová generace nepoužita; cena provozu modelu a konektorů není vyčíslená. Pouze pracovní Git větev, bez změny main či Shoptetu.
+
+**Starší revize níže se zachovávají jako historie; barevné rozlišení GLP-1/Sleep nahrazuje tato společná bordová paleta.**
+
+
 ## Aktuální revize 4 — přesně čtyři označené odstavce
 Na základě dodaného červeně označeného screenshotu byly změněny pouze odstavce pod názvy Slim GLP-1 Activator (1×), Good Sleep & Night Burn (1×) a Woman Hormonal balance (2×). Neoznačené noční drinky zůstaly beze změny. Nový text vysvětluje zákaznickou situaci, pro koho je produkt určený a konkrétní individuální čas/dávkování místo opakování velikosti balení a „bez míchání“. Nadpisy, fotografie, úvodní bannery, piktogramy, metadata balení, tlačítka, skripty, CSS i oba krátké popisy jsou zachované. Vrácení čtyř nových odstavců na jejich staré znění obnovuje přesné původní bajty obou dlouhých HTML.
 

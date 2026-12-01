@@ -1,10 +1,9 @@
 {
-  "revision": 4,
-  "source_head": "9ec4adca129c0d00822e5605778a0bdcc4c5f508",
+  "revision": 5,
+  "source_head": "96a3ed95170eb54550298662ca747655d203b672",
   "layouts": 16,
   "detail_openings": 12,
   "offline_cases": 10,
-  "offline_external_requests": [],
   "checks": [
     {
       "key": "glp1",
@@ -16,8 +15,34 @@
         "duplicateIds": [],
         "rootVisible": true,
         "images": 9,
-        "primary": "#62388e",
-        "cartActions": 0
+        "primary": "#761232",
+        "cartActions": 0,
+        "rendered_palette": [
+          {
+            "selector": ".gl-trio-title",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgba(0, 0, 0, 0)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".gl-trio-benefit-icon",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgb(118, 18, 50)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".cta-button",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgb(118, 18, 50)",
+            "border": "rgb(255, 255, 255)"
+          },
+          {
+            "selector": ".gl-trio-card-body",
+            "color": "rgb(45, 58, 70)",
+            "background": "rgb(251, 238, 241)",
+            "border": "rgb(45, 58, 70)"
+          }
+        ]
       },
       "page_errors": [],
       "failed_assets": []
@@ -32,8 +57,34 @@
         "duplicateIds": [],
         "rootVisible": true,
         "images": 9,
-        "primary": "#62388e",
-        "cartActions": 0
+        "primary": "#761232",
+        "cartActions": 0,
+        "rendered_palette": [
+          {
+            "selector": ".gl-trio-title",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgba(0, 0, 0, 0)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".gl-trio-benefit-icon",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgb(118, 18, 50)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".cta-button",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgb(118, 18, 50)",
+            "border": "rgb(255, 255, 255)"
+          },
+          {
+            "selector": ".gl-trio-card-body",
+            "color": "rgb(45, 58, 70)",
+            "background": "rgb(251, 238, 241)",
+            "border": "rgb(45, 58, 70)"
+          }
+        ]
       },
       "page_errors": [],
       "failed_assets": []
@@ -48,8 +99,34 @@
         "duplicateIds": [],
         "rootVisible": true,
         "images": 9,
-        "primary": "#62388e",
-        "cartActions": 0
+        "primary": "#761232",
+        "cartActions": 0,
+        "rendered_palette": [
+          {
+            "selector": ".gl-trio-title",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgba(0, 0, 0, 0)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".gl-trio-benefit-icon",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgb(118, 18, 50)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".cta-button",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgb(118, 18, 50)",
+            "border": "rgb(255, 255, 255)"
+          },
+          {
+            "selector": ".gl-trio-card-body",
+            "color": "rgb(45, 58, 70)",
+            "background": "rgb(251, 238, 241)",
+            "border": "rgb(45, 58, 70)"
+          }
+        ]
       },
       "page_errors": [],
       "failed_assets": []
@@ -64,8 +141,34 @@
         "duplicateIds": [],
         "rootVisible": true,
         "images": 9,
-        "primary": "#62388e",
-        "cartActions": 0
+        "primary": "#761232",
+        "cartActions": 0,
+        "rendered_palette": [
+          {
+            "selector": ".gl-trio-title",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgba(0, 0, 0, 0)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".gl-trio-benefit-icon",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgb(118, 18, 50)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".cta-button",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgb(118, 18, 50)",
+            "border": "rgb(255, 255, 255)"
+          },
+          {
+            "selector": ".gl-trio-card-body",
+            "color": "rgb(45, 58, 70)",
+            "background": "rgb(251, 238, 241)",
+            "border": "rgb(45, 58, 70)"
+          }
+        ]
       },
       "page_errors": [],
       "failed_assets": []
@@ -80,8 +183,28 @@
         "duplicateIds": [],
         "rootVisible": true,
         "images": 14,
-        "primary": "#62388e",
-        "cartActions": 0
+        "primary": "#761232",
+        "cartActions": 0,
+        "rendered_palette": [
+          {
+            "selector": ".gl-trio-short-title",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgba(0, 0, 0, 0)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".maly-ikony .gl-trio-benefit-icon",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgb(118, 18, 50)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".gl-trio-short-items li",
+            "color": "rgb(51, 51, 51)",
+            "background": "rgb(251, 238, 241)",
+            "border": "rgb(118, 18, 50)"
+          }
+        ]
       },
       "page_errors": [],
       "failed_assets": []
@@ -96,8 +219,28 @@
         "duplicateIds": [],
         "rootVisible": true,
         "images": 14,
-        "primary": "#62388e",
-        "cartActions": 0
+        "primary": "#761232",
+        "cartActions": 0,
+        "rendered_palette": [
+          {
+            "selector": ".gl-trio-short-title",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgba(0, 0, 0, 0)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".maly-ikony .gl-trio-benefit-icon",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgb(118, 18, 50)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".gl-trio-short-items li",
+            "color": "rgb(51, 51, 51)",
+            "background": "rgb(251, 238, 241)",
+            "border": "rgb(118, 18, 50)"
+          }
+        ]
       },
       "page_errors": [],
       "failed_assets": []
@@ -112,8 +255,28 @@
         "duplicateIds": [],
         "rootVisible": true,
         "images": 14,
-        "primary": "#62388e",
-        "cartActions": 0
+        "primary": "#761232",
+        "cartActions": 0,
+        "rendered_palette": [
+          {
+            "selector": ".gl-trio-short-title",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgba(0, 0, 0, 0)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".maly-ikony .gl-trio-benefit-icon",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgb(118, 18, 50)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".gl-trio-short-items li",
+            "color": "rgb(51, 51, 51)",
+            "background": "rgb(251, 238, 241)",
+            "border": "rgb(118, 18, 50)"
+          }
+        ]
       },
       "page_errors": [],
       "failed_assets": []
@@ -128,8 +291,28 @@
         "duplicateIds": [],
         "rootVisible": true,
         "images": 14,
-        "primary": "#62388e",
-        "cartActions": 0
+        "primary": "#761232",
+        "cartActions": 0,
+        "rendered_palette": [
+          {
+            "selector": ".gl-trio-short-title",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgba(0, 0, 0, 0)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".maly-ikony .gl-trio-benefit-icon",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgb(118, 18, 50)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".gl-trio-short-items li",
+            "color": "rgb(51, 51, 51)",
+            "background": "rgb(251, 238, 241)",
+            "border": "rgb(118, 18, 50)"
+          }
+        ]
       },
       "page_errors": [],
       "failed_assets": []
@@ -144,8 +327,34 @@
         "duplicateIds": [],
         "rootVisible": true,
         "images": 9,
-        "primary": "#8a6800",
-        "cartActions": 0
+        "primary": "#761232",
+        "cartActions": 0,
+        "rendered_palette": [
+          {
+            "selector": ".gl-trio-title",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgba(0, 0, 0, 0)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".gl-trio-benefit-icon",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgb(118, 18, 50)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".cta-button",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgb(118, 18, 50)",
+            "border": "rgb(255, 255, 255)"
+          },
+          {
+            "selector": ".gl-trio-card-body",
+            "color": "rgb(45, 58, 70)",
+            "background": "rgb(251, 238, 241)",
+            "border": "rgb(45, 58, 70)"
+          }
+        ]
       },
       "page_errors": [],
       "failed_assets": []
@@ -160,8 +369,34 @@
         "duplicateIds": [],
         "rootVisible": true,
         "images": 9,
-        "primary": "#8a6800",
-        "cartActions": 0
+        "primary": "#761232",
+        "cartActions": 0,
+        "rendered_palette": [
+          {
+            "selector": ".gl-trio-title",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgba(0, 0, 0, 0)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".gl-trio-benefit-icon",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgb(118, 18, 50)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".cta-button",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgb(118, 18, 50)",
+            "border": "rgb(255, 255, 255)"
+          },
+          {
+            "selector": ".gl-trio-card-body",
+            "color": "rgb(45, 58, 70)",
+            "background": "rgb(251, 238, 241)",
+            "border": "rgb(45, 58, 70)"
+          }
+        ]
       },
       "page_errors": [],
       "failed_assets": []
@@ -176,8 +411,34 @@
         "duplicateIds": [],
         "rootVisible": true,
         "images": 9,
-        "primary": "#8a6800",
-        "cartActions": 0
+        "primary": "#761232",
+        "cartActions": 0,
+        "rendered_palette": [
+          {
+            "selector": ".gl-trio-title",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgba(0, 0, 0, 0)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".gl-trio-benefit-icon",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgb(118, 18, 50)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".cta-button",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgb(118, 18, 50)",
+            "border": "rgb(255, 255, 255)"
+          },
+          {
+            "selector": ".gl-trio-card-body",
+            "color": "rgb(45, 58, 70)",
+            "background": "rgb(251, 238, 241)",
+            "border": "rgb(45, 58, 70)"
+          }
+        ]
       },
       "page_errors": [],
       "failed_assets": []
@@ -192,8 +453,34 @@
         "duplicateIds": [],
         "rootVisible": true,
         "images": 9,
-        "primary": "#8a6800",
-        "cartActions": 0
+        "primary": "#761232",
+        "cartActions": 0,
+        "rendered_palette": [
+          {
+            "selector": ".gl-trio-title",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgba(0, 0, 0, 0)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".gl-trio-benefit-icon",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgb(118, 18, 50)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".cta-button",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgb(118, 18, 50)",
+            "border": "rgb(255, 255, 255)"
+          },
+          {
+            "selector": ".gl-trio-card-body",
+            "color": "rgb(45, 58, 70)",
+            "background": "rgb(251, 238, 241)",
+            "border": "rgb(45, 58, 70)"
+          }
+        ]
       },
       "page_errors": [],
       "failed_assets": []
@@ -208,8 +495,28 @@
         "duplicateIds": [],
         "rootVisible": true,
         "images": 14,
-        "primary": "#8a6800",
-        "cartActions": 0
+        "primary": "#761232",
+        "cartActions": 0,
+        "rendered_palette": [
+          {
+            "selector": ".gl-trio-short-title",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgba(0, 0, 0, 0)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".maly-ikony .gl-trio-benefit-icon",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgb(118, 18, 50)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".gl-trio-short-items li",
+            "color": "rgb(51, 51, 51)",
+            "background": "rgb(251, 238, 241)",
+            "border": "rgb(118, 18, 50)"
+          }
+        ]
       },
       "page_errors": [],
       "failed_assets": []
@@ -224,8 +531,28 @@
         "duplicateIds": [],
         "rootVisible": true,
         "images": 14,
-        "primary": "#8a6800",
-        "cartActions": 0
+        "primary": "#761232",
+        "cartActions": 0,
+        "rendered_palette": [
+          {
+            "selector": ".gl-trio-short-title",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgba(0, 0, 0, 0)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".maly-ikony .gl-trio-benefit-icon",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgb(118, 18, 50)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".gl-trio-short-items li",
+            "color": "rgb(51, 51, 51)",
+            "background": "rgb(251, 238, 241)",
+            "border": "rgb(118, 18, 50)"
+          }
+        ]
       },
       "page_errors": [],
       "failed_assets": []
@@ -240,8 +567,28 @@
         "duplicateIds": [],
         "rootVisible": true,
         "images": 14,
-        "primary": "#8a6800",
-        "cartActions": 0
+        "primary": "#761232",
+        "cartActions": 0,
+        "rendered_palette": [
+          {
+            "selector": ".gl-trio-short-title",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgba(0, 0, 0, 0)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".maly-ikony .gl-trio-benefit-icon",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgb(118, 18, 50)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".gl-trio-short-items li",
+            "color": "rgb(51, 51, 51)",
+            "background": "rgb(251, 238, 241)",
+            "border": "rgb(118, 18, 50)"
+          }
+        ]
       },
       "page_errors": [],
       "failed_assets": []
@@ -256,193 +603,142 @@
         "duplicateIds": [],
         "rootVisible": true,
         "images": 14,
-        "primary": "#8a6800",
-        "cartActions": 0
+        "primary": "#761232",
+        "cartActions": 0,
+        "rendered_palette": [
+          {
+            "selector": ".gl-trio-short-title",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgba(0, 0, 0, 0)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".maly-ikony .gl-trio-benefit-icon",
+            "color": "rgb(118, 18, 50)",
+            "background": "rgb(118, 18, 50)",
+            "border": "rgb(118, 18, 50)"
+          },
+          {
+            "selector": ".gl-trio-short-items li",
+            "color": "rgb(51, 51, 51)",
+            "background": "rgb(251, 238, 241)",
+            "border": "rgb(118, 18, 50)"
+          }
+        ]
       },
       "page_errors": [],
       "failed_assets": []
     }
   ],
-  "opens": [
-    {
-      "key": "glp1",
-      "width": 390,
-      "index": 0,
-      "id": "476",
-      "detail": {
-        "text": 285545,
-        "forms": 0,
-        "tables": 1,
-        "links": 20,
-        "style": 1
+  "offline": {
+    "cases": 10,
+    "checks": [
+      {
+        "width": 390,
+        "key": "glp1-long",
+        "result": {
+          "overflow": false,
+          "broken": [],
+          "height": 3737,
+          "primary": "#761232"
+        }
+      },
+      {
+        "width": 390,
+        "key": "sleep-long",
+        "result": {
+          "overflow": false,
+          "broken": [],
+          "height": 3710,
+          "primary": "#761232"
+        }
+      },
+      {
+        "width": 390,
+        "key": "glp1-short",
+        "result": {
+          "overflow": false,
+          "broken": [],
+          "height": 747,
+          "primary": "#761232"
+        }
+      },
+      {
+        "width": 390,
+        "key": "sleep-short",
+        "result": {
+          "overflow": false,
+          "broken": [],
+          "height": 747,
+          "primary": "#761232"
+        }
+      },
+      {
+        "width": 390,
+        "key": "glp1-long",
+        "result": {
+          "overflow": false,
+          "broken": [],
+          "height": 3737,
+          "primary": "#761232"
+        }
+      },
+      {
+        "width": 1280,
+        "key": "glp1-long",
+        "result": {
+          "overflow": false,
+          "broken": [],
+          "height": 1987,
+          "primary": "#761232"
+        }
+      },
+      {
+        "width": 1280,
+        "key": "sleep-long",
+        "result": {
+          "overflow": false,
+          "broken": [],
+          "height": 1983,
+          "primary": "#761232"
+        }
+      },
+      {
+        "width": 1280,
+        "key": "glp1-short",
+        "result": {
+          "overflow": false,
+          "broken": [],
+          "height": 642,
+          "primary": "#761232"
+        }
+      },
+      {
+        "width": 1280,
+        "key": "sleep-short",
+        "result": {
+          "overflow": false,
+          "broken": [],
+          "height": 619,
+          "primary": "#761232"
+        }
+      },
+      {
+        "width": 1280,
+        "key": "glp1-long",
+        "result": {
+          "overflow": false,
+          "broken": [],
+          "height": 1987,
+          "primary": "#761232"
+        }
       }
-    },
-    {
-      "key": "glp1",
-      "width": 390,
-      "index": 1,
-      "id": "635",
-      "detail": {
-        "text": 43657,
-        "forms": 0,
-        "tables": 2,
-        "links": 33,
-        "style": 1
-      }
-    },
-    {
-      "key": "glp1",
-      "width": 390,
-      "index": 2,
-      "id": "644",
-      "detail": {
-        "text": 47896,
-        "forms": 0,
-        "tables": 1,
-        "links": 23,
-        "style": 1
-      }
-    },
-    {
-      "key": "glp1",
-      "width": 1280,
-      "index": 0,
-      "id": "476",
-      "detail": {
-        "text": 285545,
-        "forms": 0,
-        "tables": 1,
-        "links": 20,
-        "style": 1
-      }
-    },
-    {
-      "key": "glp1",
-      "width": 1280,
-      "index": 1,
-      "id": "635",
-      "detail": {
-        "text": 43657,
-        "forms": 0,
-        "tables": 2,
-        "links": 33,
-        "style": 1
-      }
-    },
-    {
-      "key": "glp1",
-      "width": 1280,
-      "index": 2,
-      "id": "644",
-      "detail": {
-        "text": 47896,
-        "forms": 0,
-        "tables": 1,
-        "links": 23,
-        "style": 1
-      }
-    },
-    {
-      "key": "sleep",
-      "width": 390,
-      "index": 0,
-      "id": "57",
-      "detail": {
-        "text": 278436,
-        "forms": 0,
-        "tables": 1,
-        "links": 24,
-        "style": 1
-      }
-    },
-    {
-      "key": "sleep",
-      "width": 390,
-      "index": 1,
-      "id": "635",
-      "detail": {
-        "text": 43657,
-        "forms": 0,
-        "tables": 2,
-        "links": 33,
-        "style": 1
-      }
-    },
-    {
-      "key": "sleep",
-      "width": 390,
-      "index": 2,
-      "id": "644",
-      "detail": {
-        "text": 47896,
-        "forms": 0,
-        "tables": 1,
-        "links": 23,
-        "style": 1
-      }
-    },
-    {
-      "key": "sleep",
-      "width": 1280,
-      "index": 0,
-      "id": "57",
-      "detail": {
-        "text": 278436,
-        "forms": 0,
-        "tables": 1,
-        "links": 24,
-        "style": 1
-      }
-    },
-    {
-      "key": "sleep",
-      "width": 1280,
-      "index": 1,
-      "id": "635",
-      "detail": {
-        "text": 43657,
-        "forms": 0,
-        "tables": 2,
-        "links": 33,
-        "style": 1
-      }
-    },
-    {
-      "key": "sleep",
-      "width": 1280,
-      "index": 2,
-      "id": "644",
-      "detail": {
-        "text": 47896,
-        "forms": 0,
-        "tables": 1,
-        "links": 23,
-        "style": 1
-      }
-    }
-  ],
-  "changed_copy_occurrences": 4,
-  "unique_products_changed": 3,
-  "only_selected_paragraphs_changed": true,
-  "short_files_byte_identical": true,
-  "scripts_photos_styles_and_unmarked_cards_unchanged": true,
-  "cms_modified": false,
-  "files": [
-    {
-      "path": "web/Golden Life Hormonal GLP-1 Trio/hormonal-glp-1-trio-cz.html",
-      "sha256": "57775051ad5448bb84b38b179cf320527a81f02e2a57ed5e01b37ad998fc832c"
-    },
-    {
-      "path": "web/Golden Life Hormonal GLP-1 Trio/maly/hormonal-glp-1-trio-maly-cz.html",
-      "sha256": "c589a713b3cb14c3752c8b48c4e47cc7f4ed00b2d0f36efacc27461c88f93f70"
-    },
-    {
-      "path": "web/Golden Life Hormonal Sleep Trio/hormonal-sleep-trio-cz.html",
-      "sha256": "c82653992a3c3c734a1a5fff15e05893d30eea4791f2adb8067815a8a25061c5"
-    },
-    {
-      "path": "web/Golden Life Hormonal Sleep Trio/maly/hormonal-sleep-trio-maly-cz.html",
-      "sha256": "af18e4e9f4629a6d300f8e81e59542efb2545ebafe83c9279785b90dd1af5b62"
-    }
-  ]
+    ],
+    "page_errors": [],
+    "external_requests": []
+  },
+  "method": "Isolated browser fixtures at Golden Life origin with exact Git fragments; canonical source snapshots and actual downloaded media/CSS. No CMS save, checkout, or native new-bundle SKU test.",
+  "same_burgundy_all_four_fragments": true,
+  "only_colours_changed": true,
+  "cms_modified": false
 }
