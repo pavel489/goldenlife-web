@@ -1,0 +1,101 @@
+{
+  "revision": 4,
+  "requested_scope": "Only four red-marked card paragraphs: 476 once, 57 once, 644 twice. Drink cards, photographs, hero, short descriptions and all scripts/styles remain unchanged.",
+  "source_head": "9ec4adca129c0d00822e5605778a0bdcc4c5f508",
+  "copy": {
+    "476": "Hlídáš si váhu a řešíš chutě mezi jídly? Activator s berberinem zařadíš do denní rutiny při práci na svém jídelníčku. Užívej 2 tobolky s jídlem, ideálně s obědem.",
+    "57": "Chceš večer zvolnit a dát kvalitnímu spánku prioritu? Good Sleep & Night Burn patří do večerní rutiny dospělých. Užívej 2 tobolky 30–60 minut před spaním a zapij je vodou.",
+    "644": "Rostlinná péče pro ženy v období hormonálních změn, zejména v perimenopauze a menopauze. Woman Hormonal balance se shatavari zařadíš do každodenní rutiny — 2 kapsle denně s jídlem a vodou."
+  },
+  "changes": [
+    {
+      "path": "web/Golden Life Hormonal GLP-1 Trio/hormonal-glp-1-trio-cz.html",
+      "updates": [
+        {
+          "id": "476",
+          "old_fragment": "<p>Berberin v tobolkách, bez přípravy nápoje. Do tvé sestavy patří celé balení 60 tobolek Slim GLP-1 Activator s Berberinem.</p>",
+          "new_fragment": "<p>Hlídáš si váhu a řešíš chutě mezi jídly? Activator s berberinem zařadíš do denní rutiny při práci na svém jídelníčku. Užívej 2 tobolky s jídlem, ideálně s obědem.</p>",
+          "copy": "Hlídáš si váhu a řešíš chutě mezi jídly? Activator s berberinem zařadíš do denní rutiny při práci na svém jídelníčku. Užívej 2 tobolky s jídlem, ideálně s obědem."
+        },
+        {
+          "id": "644",
+          "old_fragment": "<p>Rostlinná receptura v kapslích se shatavari, drmkem a červeným jetelem. Do tria patří celé balení 60 kapslí Woman Hormonal balance.</p>",
+          "new_fragment": "<p>Rostlinná péče pro ženy v období hormonálních změn, zejména v perimenopauze a menopauze. Woman Hormonal balance se shatavari zařadíš do každodenní rutiny — 2 kapsle denně s jídlem a vodou.</p>",
+          "copy": "Rostlinná péče pro ženy v období hormonálních změn, zejména v perimenopauze a menopauze. Woman Hormonal balance se shatavari zařadíš do každodenní rutiny — 2 kapsle denně s jídlem a vodou."
+        }
+      ],
+      "only_selected_paragraphs_changed": true,
+      "unchanged": false,
+      "before_sha256": "0a00635ab775ee9822056ff098f53ca78deaf02470f5b98eeb0507b71776107b",
+      "after_sha256": "57775051ad5448bb84b38b179cf320527a81f02e2a57ed5e01b37ad998fc832c"
+    },
+    {
+      "path": "web/Golden Life Hormonal GLP-1 Trio/maly/hormonal-glp-1-trio-maly-cz.html",
+      "updates": [],
+      "only_selected_paragraphs_changed": true,
+      "unchanged": true,
+      "before_sha256": "c589a713b3cb14c3752c8b48c4e47cc7f4ed00b2d0f36efacc27461c88f93f70",
+      "after_sha256": "c589a713b3cb14c3752c8b48c4e47cc7f4ed00b2d0f36efacc27461c88f93f70"
+    },
+    {
+      "path": "web/Golden Life Hormonal Sleep Trio/hormonal-sleep-trio-cz.html",
+      "updates": [
+        {
+          "id": "57",
+          "old_fragment": "<p>Good Sleep &amp; Night Burn v tobolkách, bez míchání a přípravy nápoje. V triu dostaneš plné balení 90 tobolek.</p>",
+          "new_fragment": "<p>Chceš večer zvolnit a dát kvalitnímu spánku prioritu? Good Sleep &amp; Night Burn patří do večerní rutiny dospělých. Užívej 2 tobolky 30–60 minut před spaním a zapij je vodou.</p>",
+          "copy": "Chceš večer zvolnit a dát kvalitnímu spánku prioritu? Good Sleep & Night Burn patří do večerní rutiny dospělých. Užívej 2 tobolky 30–60 minut před spaním a zapij je vodou."
+        },
+        {
+          "id": "644",
+          "old_fragment": "<p>Rostlinná receptura v kapslích se shatavari, drmkem a červeným jetelem. Do tria patří celé balení 60 kapslí Woman Hormonal balance.</p>",
+          "new_fragment": "<p>Rostlinná péče pro ženy v období hormonálních změn, zejména v perimenopauze a menopauze. Woman Hormonal balance se shatavari zařadíš do každodenní rutiny — 2 kapsle denně s jídlem a vodou.</p>",
+          "copy": "Rostlinná péče pro ženy v období hormonálních změn, zejména v perimenopauze a menopauze. Woman Hormonal balance se shatavari zařadíš do každodenní rutiny — 2 kapsle denně s jídlem a vodou."
+        }
+      ],
+      "only_selected_paragraphs_changed": true,
+      "unchanged": false,
+      "before_sha256": "42fa4558787b2bc12838f269537ff7110c426cd5765d7d49f52ec6a36166b1dc",
+      "after_sha256": "c82653992a3c3c734a1a5fff15e05893d30eea4791f2adb8067815a8a25061c5"
+    },
+    {
+      "path": "web/Golden Life Hormonal Sleep Trio/maly/hormonal-sleep-trio-maly-cz.html",
+      "updates": [],
+      "only_selected_paragraphs_changed": true,
+      "unchanged": true,
+      "before_sha256": "af18e4e9f4629a6d300f8e81e59542efb2545ebafe83c9279785b90dd1af5b62",
+      "after_sha256": "af18e4e9f4629a6d300f8e81e59542efb2545ebafe83c9279785b90dd1af5b62"
+    }
+  ],
+  "evidence": [
+    {
+      "key": "activator",
+      "id": "476",
+      "url": "https://www.golden-life.cz/slim-glp-1-activator-s-berberinem/",
+      "dosing_quote": "a dostupnost najdeš u nákupu nahoře. Přejít k nákupu Jak užívat Návod k použití Doporučená denní dávka: 2 tobolky denně, nejlépe s jídlem a dostatkem vody (ideálně s obědem). Doporučená denní dávka nesmí být překročena. Skladování Skladujte na suchém místě do 25 °C. Uchovávejte mimo dosah dětí a přímého slunečního záření. Upozornění Nevhodné pro těhotné a kojící ženy a při alergii na některou z použitých surovin. Nenahradí vyváženou stravu. Doplněk stravy. Není náhradou pestré a vyvážené stravy. Nepřekračujte doporučenou denní dávku. Uchovávejte mimo dosah dětí. Složení Extrakt z indického dřínu ( Berberis aristata ) standardizovaný na berberin HCl 97 %, extrakt z bílého morušovníku ( Morus alba ), cejlonská skořice ( Ci",
+      "targeting_quotes": []
+    },
+    {
+      "key": "sleep",
+      "id": "57",
+      "url": "https://www.golden-life.cz/good-sleep-night-burn/",
+      "dosing_quote": "at Bez lepku Bez GMO Bez přídatných látek Bez laktózy Bez cukru Návod k použití Doporučená denní dávka: 2 tobolky 30–60 minut před spánkem, zapít dostatečným množstvím vody. Skladování Skladovat v suchu, mimo dosah dětí a slunečních paprsků, při teplotě do 25 °C. Upozornění Nevhodné pro děti, těhotné a kojící. Při užívání léků na tlak či sedativa konzultujte použití s lékařem. Nenahrazuje pestrou stravu. Složení Garcinia cambogia (HCA), mučenka pletní, meduňka lékařská, řimbaba obecná, kozlík lékařský, wakame, chmel otáčivý, hloh; rostlinná tobolka. Souhrnný obsah Množství účinných látek v jedné tobolce ve 2 tobolkách Garcinia cambogia 335 mg (*% RHP) 670 mg (*% RHP) z toho HCA 234,5 mg (11,7 % RHP) 469 mg (35,2 % RHP) M",
+      "targeting_quotes": [
+        "imo dosah dětí. Good Sleep & Night Burn Good Sleep & Night Burn kombinuje klidný spánek , kontrolu večerních chutí a noční spalování tuků v jednom produktu. Bylinná směs pro zklidnění nervové soustavy je doplněna o HCA z garcinie pro pocit sytosti a kontrolu chuti k jídlu. Hlavní účinky Good Sleep & Night Burn Zlepšuje kvalitu spánku Noční spalování tuků Podporuje detoxikaci Snižuje chuť",
+        "Detailní popis produktu Good Sleep & Night Burn | Lepší spánek a noční spalování Good Sleep & Night Burn · Golden Life VEČER PATŘÍ TOBĚ. Bylinné extrakty a HCA z garcinie Každý večer chvíle jen pro sebe. Dopřej si svůj večerní rituál. 90 tobolek v balení 2 tobolky denně 45 denních dávek Co je uvnitř Zavřít informace × Bylinné extrakty a HCA Garcinia camb"
+      ]
+    },
+    {
+      "key": "woman",
+      "id": "644",
+      "url": "https://www.golden-life.cz/woman-hormonal-balance/",
+      "dosing_quote": "vat Lactose free Additives free GMO free Gluten free Sugar free Návod k použití Užívejte doporučenou denní dávku 2 kapsle s dostatečným množstvím vody a jídla. Nepřekračujte doporučenou denní dávku. Vhodné užívat dlouhodobě, minimálně 3 měsíce. Skladování Skladovat v suchu a při teplotě do 25 °C, mimo dosah dětí a slunečních paprsků. Po odebrání potřebného množství obal ihned uzavřít. Omezení Tento doplněk stravy není náhradou pestré stravy. Kojící a těhotné ženy by měly užívání konzultovat se svým lékařem. Nepřekračujte doporučenou denní dávku. Uchovávejte mimo dosah malých dětí. Složení Shatavari kořenový extrakt 10:1, veganská kapsle, řebříčkový extrakt 10:1, chmelový extrakt 10:1, extrakt z listů Damiany 10:1, extrak",
+      "targeting_quotes": [
+        "yvy nálad, které přijdou bez varování. Zase pocit, že tělo si žije vlastním životem. PMS, perimenopauza, menopauza – různá jména pro stejný pocit, že hormony rozhodují za vás. Proto je tu Woman Hormonal Balance – prémiový komplex ajurvédských bylin pro ženy postavený na Shatavari , jedné z nejuznávanějších bylin ženského zdraví v ajurvédě, doplněné o dalších sedm bylinných extraktů. Dohr",
+        "ek a řebříček pro menstruační komfort a podporu pohody během vašich dnů. Komfort v období menopauzy Shatavari a červený jetel pro podporu pohody v období přechodu. Vybrat péči pro sebe Prohlédnout zdroje k ingrediencím 60 tobolek · 2 denně · 30 denních dávek Vybrané studie k ingrediencím Odkazy pro ty, kteří chtějí složení prozkoumat podrobněji. Publikace zkoumaly konkrétní suroviny a dá",
+        "y přichází pocit, že si tělo žije vlastním životem – návaly horka, podrážděnost, neklidný spánek. Shatavari. Drmek. Červený jetel. Chmel. Řebříček. Damiana. Tribulus. BioPerine®. Woman Hormonal Balance se Shatavari jde přirozenou cestou – osm rostlinných extraktů v přesných dávkách , bez syntetických hormonů. Přírodní podpora, která tělu pomáhá znovu nastavit přirozenou rovnováhu. Časté "
+      ]
+    }
+  ],
+  "claims_note": "Customer goals/audience/individual use timing, not a promise that the product reduces appetite, burns fat, balances hormones or treats insomnia. Historic health wording in packaging/canonical imported descriptions is not approved by this edit. Product-specific brand files do not provide approved wording for those stronger effects. No new joint dosing regimen is established."
+}

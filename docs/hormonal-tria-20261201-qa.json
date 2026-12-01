@@ -1,7 +1,6 @@
 {
-  "revision": 3,
-  "source_head": "61add71e78222d424a8754ccbf42fefd9e33e393",
-  "css_commit": "ae2d92dec63e1f7852fc4872e1834d9435eef478",
+  "revision": 4,
+  "source_head": "9ec4adca129c0d00822e5605778a0bdcc4c5f508",
   "layouts": 16,
   "detail_openings": 12,
   "offline_cases": 10,
@@ -422,16 +421,16 @@
       }
     }
   ],
-  "hero_images_per_long_page": 1,
+  "changed_copy_occurrences": 4,
+  "unique_products_changed": 3,
+  "only_selected_paragraphs_changed": true,
   "short_files_byte_identical": true,
-  "scripts_and_sales_copy_unchanged": true,
-  "photo_source_manifest": "docs/hormonal-tria-20261201-photo-sources-v3.json",
+  "scripts_photos_styles_and_unmarked_cards_unchanged": true,
   "cms_modified": false,
-  "native_bundle_ids": null,
   "files": [
     {
       "path": "web/Golden Life Hormonal GLP-1 Trio/hormonal-glp-1-trio-cz.html",
-      "sha256": "0a00635ab775ee9822056ff098f53ca78deaf02470f5b98eeb0507b71776107b"
+      "sha256": "57775051ad5448bb84b38b179cf320527a81f02e2a57ed5e01b37ad998fc832c"
     },
     {
       "path": "web/Golden Life Hormonal GLP-1 Trio/maly/hormonal-glp-1-trio-maly-cz.html",
@@ -439,7 +438,7 @@
     },
     {
       "path": "web/Golden Life Hormonal Sleep Trio/hormonal-sleep-trio-cz.html",
-      "sha256": "42fa4558787b2bc12838f269537ff7110c426cd5765d7d49f52ec6a36166b1dc"
+      "sha256": "c82653992a3c3c734a1a5fff15e05893d30eea4791f2adb8067815a8a25061c5"
     },
     {
       "path": "web/Golden Life Hormonal Sleep Trio/maly/hormonal-sleep-trio-maly-cz.html",

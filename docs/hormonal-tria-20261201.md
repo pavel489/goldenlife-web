@@ -1,5 +1,19 @@
 # Hormonal GLP-1 Trio a Hormonal Sleep Trio — nové návrhy
 
+## Aktuální revize 4 — přesně čtyři označené odstavce
+Na základě dodaného červeně označeného screenshotu byly změněny pouze odstavce pod názvy Slim GLP-1 Activator (1×), Good Sleep & Night Burn (1×) a Woman Hormonal balance (2×). Neoznačené noční drinky zůstaly beze změny. Nový text vysvětluje zákaznickou situaci, pro koho je produkt určený a konkrétní individuální čas/dávkování místo opakování velikosti balení a „bez míchání“. Nadpisy, fotografie, úvodní bannery, piktogramy, metadata balení, tlačítka, skripty, CSS i oba krátké popisy jsou zachované. Vrácení čtyř nových odstavců na jejich staré znění obnovuje přesné původní bajty obou dlouhých HTML.
+
+Dávkování bylo čerstvě ověřeno na přesných veřejných samostatných produktech 476,57,644: Activator 2 tobolky s jídlem, ideálně s obědem; Good Sleep 2 tobolky 30–60 minut před spaním; Woman 2 kapsle denně s jídlem a vodou. Cílení Woman na období hormonálních změn vychází z vlastního produktového kontextu, nikoli odhadu podle barvy/obalu. Nepřidává se společný dávkovací režim tria.
+
+Prodejní přístup představuje zákaznické přání a situaci, nikoli garantovaný fyziologický účinek. Text neslibuje snížení chuti, spalování tuku, srovnání hormonů nebo léčbu nespavosti. Pro takové silnější formulace nebyla v dostupných vlastních info.md doložena schválená alternativa; historický web a potisk nejsou jejich whitelist. Toto zůstává pracovní návrh, ne právní nebo zdravotní schválení.
+
+Ověření: 16 layoutů 320/390/768/1280, přesná nová copy ve všech čtyřech výskytech, původní fotografie, 12 otevření kanonických detailů, krátké popisy byteově shodné. Offline náhled: 10 opakovaných přepnutí, žádná JS chyba ani externí požadavek. Reálné exporty tří unikátních upravených karet vizuálně zkontrolovány. Snapshot-based fixture QA není nové nasazení do Shoptetu ani test fyzického telefonu/Safari.
+
+Zdroje: dodaný označený screenshot, aktuální vzdálená pracovní větev, brand/RULES.md, dostupné produktové info.md a čerstvě ověřené návody samostatných produktů. Zpracování GPT-6.1-Sol, Python/BeautifulSoup a Chromium/Playwright. Beze změny fotografií a bez placené obrazové generace; modelové/connectorové náklady nejsou vyčíslené. Žádné zásahy do main či Shoptetu.
+
+**Starší revize níže se zachovávají jako historie; čtyři označené odstavce nahrazuje tato revize.**
+
+
 ## Aktuální revize 3 — jedna hlavní fotografie balíčku v banneru
 - Každý úvodní banner má právě jednu skutečnou celkovou hlavní fotografii svého balíčku. Tři samostatné IMG a původní popisek sestavy jsou odstraněné. Nejde o novou koláž ani generovanou fotografii.
 - Dvě hlavní fotografie byly získány z ověřených přesných produktových GUID přes existující Shoptet spojení, z položek images.isMainImage=true. Veřejné detailové stránky těchto dvou nových balíčků jsou zatím nedostupné kvůli skryté viditelnosti; viditelnost se neměnila. Není z toho dovozena chybějící galerie.
