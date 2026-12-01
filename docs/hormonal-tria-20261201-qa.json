@@ -1,0 +1,507 @@
+{
+  "base": "e840ddbec283409bf5ac5972f5ef528ba5b4a84a",
+  "assets": "7d4af16884c373395d1a281a8ea8b8748de2c075",
+  "layouts": 16,
+  "detail_openings": 12,
+  "offline_cases": 10,
+  "offline_external_requests": [],
+  "cms_modified": false,
+  "native_bundle_ids": null,
+  "files": [
+    {
+      "path": "web/Golden Life Hormonal GLP-1 Trio/hormonal-glp-1-trio-cz.html",
+      "sha256": "a3354addcc6a37f56e45b22821bcd4053d0988b021ecbe1e666bee173819f571"
+    },
+    {
+      "path": "web/Golden Life Hormonal GLP-1 Trio/maly/hormonal-glp-1-trio-maly-cz.html",
+      "sha256": "2a1324c14a15eac519911853a373eebb0a50b4607afc00cc6e33e51415e30b75"
+    },
+    {
+      "path": "web/Golden Life Hormonal Sleep Trio/hormonal-sleep-trio-cz.html",
+      "sha256": "1dbe8b9c611ae2ba8cb44af7bee30386a1c9fd6190b1e85630468090eabd97f8"
+    },
+    {
+      "path": "web/Golden Life Hormonal Sleep Trio/maly/hormonal-sleep-trio-maly-cz.html",
+      "sha256": "2a15395e1bbaa9f9ec545ce7938fbf6e1681843b0bd4f9728fef343b65b197c3"
+    }
+  ],
+  "checks": [
+    {
+      "key": "glp1",
+      "kind": "long",
+      "width": 320,
+      "result": {
+        "overflow": false,
+        "broken": [],
+        "duplicateIds": [],
+        "rootVisible": true,
+        "images": 11,
+        "primary": "#62388e",
+        "cartActions": 0
+      },
+      "page_errors": [],
+      "failed_assets": []
+    },
+    {
+      "key": "glp1",
+      "kind": "long",
+      "width": 390,
+      "result": {
+        "overflow": false,
+        "broken": [],
+        "duplicateIds": [],
+        "rootVisible": true,
+        "images": 11,
+        "primary": "#62388e",
+        "cartActions": 0
+      },
+      "page_errors": [],
+      "failed_assets": []
+    },
+    {
+      "key": "glp1",
+      "kind": "long",
+      "width": 768,
+      "result": {
+        "overflow": false,
+        "broken": [],
+        "duplicateIds": [],
+        "rootVisible": true,
+        "images": 11,
+        "primary": "#62388e",
+        "cartActions": 0
+      },
+      "page_errors": [],
+      "failed_assets": []
+    },
+    {
+      "key": "glp1",
+      "kind": "long",
+      "width": 1280,
+      "result": {
+        "overflow": false,
+        "broken": [],
+        "duplicateIds": [],
+        "rootVisible": true,
+        "images": 11,
+        "primary": "#62388e",
+        "cartActions": 0
+      },
+      "page_errors": [],
+      "failed_assets": []
+    },
+    {
+      "key": "glp1",
+      "kind": "short",
+      "width": 320,
+      "result": {
+        "overflow": false,
+        "broken": [],
+        "duplicateIds": [],
+        "rootVisible": true,
+        "images": 0,
+        "primary": "#62388e",
+        "cartActions": 0
+      },
+      "page_errors": [],
+      "failed_assets": []
+    },
+    {
+      "key": "glp1",
+      "kind": "short",
+      "width": 390,
+      "result": {
+        "overflow": false,
+        "broken": [],
+        "duplicateIds": [],
+        "rootVisible": true,
+        "images": 0,
+        "primary": "#62388e",
+        "cartActions": 0
+      },
+      "page_errors": [],
+      "failed_assets": []
+    },
+    {
+      "key": "glp1",
+      "kind": "short",
+      "width": 768,
+      "result": {
+        "overflow": false,
+        "broken": [],
+        "duplicateIds": [],
+        "rootVisible": true,
+        "images": 0,
+        "primary": "#62388e",
+        "cartActions": 0
+      },
+      "page_errors": [],
+      "failed_assets": []
+    },
+    {
+      "key": "glp1",
+      "kind": "short",
+      "width": 1280,
+      "result": {
+        "overflow": false,
+        "broken": [],
+        "duplicateIds": [],
+        "rootVisible": true,
+        "images": 0,
+        "primary": "#62388e",
+        "cartActions": 0
+      },
+      "page_errors": [],
+      "failed_assets": []
+    },
+    {
+      "key": "sleep",
+      "kind": "long",
+      "width": 320,
+      "result": {
+        "overflow": false,
+        "broken": [],
+        "duplicateIds": [],
+        "rootVisible": true,
+        "images": 11,
+        "primary": "#8a6800",
+        "cartActions": 0
+      },
+      "page_errors": [],
+      "failed_assets": []
+    },
+    {
+      "key": "sleep",
+      "kind": "long",
+      "width": 390,
+      "result": {
+        "overflow": false,
+        "broken": [],
+        "duplicateIds": [],
+        "rootVisible": true,
+        "images": 11,
+        "primary": "#8a6800",
+        "cartActions": 0
+      },
+      "page_errors": [],
+      "failed_assets": []
+    },
+    {
+      "key": "sleep",
+      "kind": "long",
+      "width": 768,
+      "result": {
+        "overflow": false,
+        "broken": [],
+        "duplicateIds": [],
+        "rootVisible": true,
+        "images": 11,
+        "primary": "#8a6800",
+        "cartActions": 0
+      },
+      "page_errors": [],
+      "failed_assets": []
+    },
+    {
+      "key": "sleep",
+      "kind": "long",
+      "width": 1280,
+      "result": {
+        "overflow": false,
+        "broken": [],
+        "duplicateIds": [],
+        "rootVisible": true,
+        "images": 11,
+        "primary": "#8a6800",
+        "cartActions": 0
+      },
+      "page_errors": [],
+      "failed_assets": []
+    },
+    {
+      "key": "sleep",
+      "kind": "short",
+      "width": 320,
+      "result": {
+        "overflow": false,
+        "broken": [],
+        "duplicateIds": [],
+        "rootVisible": true,
+        "images": 0,
+        "primary": "#8a6800",
+        "cartActions": 0
+      },
+      "page_errors": [],
+      "failed_assets": []
+    },
+    {
+      "key": "sleep",
+      "kind": "short",
+      "width": 390,
+      "result": {
+        "overflow": false,
+        "broken": [],
+        "duplicateIds": [],
+        "rootVisible": true,
+        "images": 0,
+        "primary": "#8a6800",
+        "cartActions": 0
+      },
+      "page_errors": [],
+      "failed_assets": []
+    },
+    {
+      "key": "sleep",
+      "kind": "short",
+      "width": 768,
+      "result": {
+        "overflow": false,
+        "broken": [],
+        "duplicateIds": [],
+        "rootVisible": true,
+        "images": 0,
+        "primary": "#8a6800",
+        "cartActions": 0
+      },
+      "page_errors": [],
+      "failed_assets": []
+    },
+    {
+      "key": "sleep",
+      "kind": "short",
+      "width": 1280,
+      "result": {
+        "overflow": false,
+        "broken": [],
+        "duplicateIds": [],
+        "rootVisible": true,
+        "images": 0,
+        "primary": "#8a6800",
+        "cartActions": 0
+      },
+      "page_errors": [],
+      "failed_assets": []
+    }
+  ],
+  "opens": [
+    {
+      "key": "glp1",
+      "width": 390,
+      "index": 0,
+      "id": "476",
+      "detail": {
+        "text": 285545,
+        "forms": 0,
+        "tables": 1,
+        "links": 20,
+        "style": 1
+      }
+    },
+    {
+      "key": "glp1",
+      "width": 390,
+      "index": 1,
+      "id": "635",
+      "detail": {
+        "text": 43657,
+        "forms": 0,
+        "tables": 2,
+        "links": 33,
+        "style": 1
+      }
+    },
+    {
+      "key": "glp1",
+      "width": 390,
+      "index": 2,
+      "id": "644",
+      "detail": {
+        "text": 47896,
+        "forms": 0,
+        "tables": 1,
+        "links": 23,
+        "style": 1
+      }
+    },
+    {
+      "key": "glp1",
+      "width": 1280,
+      "index": 0,
+      "id": "476",
+      "detail": {
+        "text": 285545,
+        "forms": 0,
+        "tables": 1,
+        "links": 20,
+        "style": 1
+      }
+    },
+    {
+      "key": "glp1",
+      "width": 1280,
+      "index": 1,
+      "id": "635",
+      "detail": {
+        "text": 43657,
+        "forms": 0,
+        "tables": 2,
+        "links": 33,
+        "style": 1
+      }
+    },
+    {
+      "key": "glp1",
+      "width": 1280,
+      "index": 2,
+      "id": "644",
+      "detail": {
+        "text": 47896,
+        "forms": 0,
+        "tables": 1,
+        "links": 23,
+        "style": 1
+      }
+    },
+    {
+      "key": "sleep",
+      "width": 390,
+      "index": 0,
+      "id": "57",
+      "detail": {
+        "text": 278436,
+        "forms": 0,
+        "tables": 1,
+        "links": 24,
+        "style": 1
+      }
+    },
+    {
+      "key": "sleep",
+      "width": 390,
+      "index": 1,
+      "id": "635",
+      "detail": {
+        "text": 43657,
+        "forms": 0,
+        "tables": 2,
+        "links": 33,
+        "style": 1
+      }
+    },
+    {
+      "key": "sleep",
+      "width": 390,
+      "index": 2,
+      "id": "644",
+      "detail": {
+        "text": 47896,
+        "forms": 0,
+        "tables": 1,
+        "links": 23,
+        "style": 1
+      }
+    },
+    {
+      "key": "sleep",
+      "width": 1280,
+      "index": 0,
+      "id": "57",
+      "detail": {
+        "text": 278436,
+        "forms": 0,
+        "tables": 1,
+        "links": 24,
+        "style": 1
+      }
+    },
+    {
+      "key": "sleep",
+      "width": 1280,
+      "index": 1,
+      "id": "635",
+      "detail": {
+        "text": 43657,
+        "forms": 0,
+        "tables": 2,
+        "links": 33,
+        "style": 1
+      }
+    },
+    {
+      "key": "sleep",
+      "width": 1280,
+      "index": 2,
+      "id": "644",
+      "detail": {
+        "text": 47896,
+        "forms": 0,
+        "tables": 1,
+        "links": 23,
+        "style": 1
+      }
+    }
+  ],
+  "public_assets": [
+    {
+      "path": "assets/hormonal-tria-20261201/sleep.png",
+      "url": "https://raw.githubusercontent.com/pavel489/goldenlife-web/7d4af16884c373395d1a281a8ea8b8748de2c075/assets/hormonal-tria-20261201/sleep.png",
+      "http": 200,
+      "mime": "image/png",
+      "bytes_match": true
+    },
+    {
+      "path": "assets/hormonal-tria-20261201/drink.png",
+      "url": "https://raw.githubusercontent.com/pavel489/goldenlife-web/7d4af16884c373395d1a281a8ea8b8748de2c075/assets/hormonal-tria-20261201/drink.png",
+      "http": 200,
+      "mime": "image/png",
+      "bytes_match": true
+    },
+    {
+      "path": "assets/hormonal-tria-20261201/tria.css",
+      "url": "https://cdn.jsdelivr.net/gh/pavel489/goldenlife-web@7d4af16884c373395d1a281a8ea8b8748de2c075/assets/hormonal-tria-20261201/tria.css",
+      "http": 200,
+      "mime": "text/css; charset=utf-8",
+      "bytes_match": true
+    },
+    {
+      "path": "assets/hormonal-tria-20261201/woman.png",
+      "url": "https://raw.githubusercontent.com/pavel489/goldenlife-web/7d4af16884c373395d1a281a8ea8b8748de2c075/assets/hormonal-tria-20261201/woman.png",
+      "http": 200,
+      "mime": "image/png",
+      "bytes_match": true
+    },
+    {
+      "path": "assets/hormonal-tria-20261201/detail-loader.js",
+      "url": "https://cdn.jsdelivr.net/gh/pavel489/goldenlife-web@7d4af16884c373395d1a281a8ea8b8748de2c075/assets/hormonal-tria-20261201/detail-loader.js",
+      "http": 200,
+      "mime": "application/javascript; charset=utf-8",
+      "bytes_match": true
+    },
+    {
+      "path": "assets/hormonal-tria-20261201/activator.png",
+      "url": "https://raw.githubusercontent.com/pavel489/goldenlife-web/7d4af16884c373395d1a281a8ea8b8748de2c075/assets/hormonal-tria-20261201/activator.png",
+      "http": 200,
+      "mime": "image/png",
+      "bytes_match": true
+    }
+  ],
+  "limitations": [
+    "Isolated fixtures and captured canonical source descriptions, not saved new Shoptet products",
+    "No checkout, physical-device Safari or safe-combination approval",
+    "Source fonts and historical packaging claims are not approved by these tests"
+  ],
+  "negative_tests": [
+    {
+      "mode": "identity-retry",
+      "pass": true,
+      "events": []
+    },
+    {
+      "mode": "cdn-fallback",
+      "pass": true,
+      "events": [
+        "cdn-blocked"
+      ]
+    }
+  ]
+}
