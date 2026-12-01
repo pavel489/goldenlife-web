@@ -1,5 +1,19 @@
 # Hormonal GLP-1 Trio a Hormonal Sleep Trio — nové návrhy
 
+## Aktuální revize 3 — jedna hlavní fotografie balíčku v banneru
+- Každý úvodní banner má právě jednu skutečnou celkovou hlavní fotografii svého balíčku. Tři samostatné IMG a původní popisek sestavy jsou odstraněné. Nejde o novou koláž ani generovanou fotografii.
+- Dvě hlavní fotografie byly získány z ověřených přesných produktových GUID přes existující Shoptet spojení, z položek images.isMainImage=true. Veřejné detailové stránky těchto dvou nových balíčků jsou zatím nedostupné kvůli skryté viditelnosti; viditelnost se neměnila. Není z toho dovozena chybějící galerie.
+- Všech šest výskytů obrázků v přehledových kartách nyní odkazuje přímo na čerstvě ověřené hlavní fotografie samostatných produktů 476,57,635,644, nikoli na připravené marginové výřezy v Gitu. Čtyři unikátní zdroje, šest použití.
+- Krátké popisy jsou byteově stejné jako vzdálená revize před touto opravou, včetně pěti piktogramů a ikon metadat. Prodejní texty, všechny původní skripty, obsah/pořadí produktů, načítání detailů a odstranění výstražného bloku jsou zachované.
+- U hlavních fotografií nebyl změněn obal, potisk, geometrie ani barvy. Používají se přesné katalogové PNG URL, contain a kompletní zdrojová plocha; nevydává se tím potvrzení právní správnosti historického potisku.
+- V katalogu je Sleep zatím napsané doslova „Hormonal Seep Trio“. Fotografie a existující popis potvrzují požadovanou sestavu, v Git návrhu zůstává uživatelem dané „Hormonal Sleep Trio“. Katalogový název/slug se neupravoval. Variantové kódy ani prefixy CDN nejsou nově prohlášené za nativní ID pro nákupní skript.
+- Veřejné fotografie a desktopové/mobilní exporty byly skutečně vizuálně zkontrolovány. 16 layoutových scénářů, 12 otevření kanonických detailů, přesně jeden hero IMG, správné odkazy všech karet, bez rozbitých hlavních obrázků či přetoku. Offline soubor prošel 10 přepnutími a otevíráním snapshotů detailů bez externích požadavků; jeho obrázky jsou pouze preview WebP deriváty.
+- První neúspěšný lokální test narazil na chybějící revizní cache adresář, nikoli chybějící fotografii. Offline test byl zpřesněn čekáním na skutečné decode obrázků namísto pevného 200ms odhadu; vlastní offline fotografie se načítají eager. Uváděné úspěšné výsledky patří následným opakovaným běhům.
+- Změny jsou jen ve stejné Git pracovní větvi, do Shoptetu ani main se neukládalo. GPT-6.1-Sol, Python/BeautifulSoup/Pillow/Chromium; bez nové obrazové generace, cena modelového a connectorového provozu není vyčíslená.
+
+**Starší revize níže se zachovávají jako historie; jejich popis obrázků nahrazuje tato revize.**
+
+
 ## Aktuální revize 2 — prodejnější texty a krátké piktogramy
 - Ze zákaznických dlouhých popisů byl na přímou žádost odstraněn samostatný blok „Než začneš produkty kombinovat“. V krátkých popisech bylo odstraněno vlastní redakční poučení o kombinaci; standardní poučení o doplňku stravy zůstává.
 - Nové prodejní úvody staví na osobním rituálu, skutečné podobě produktu a třech plných baleních. GLP-1: „Berberin přes den. Višňový rituál na večer.“ Sleep: „Udělej si z večera chvíli pro sebe.“ CTA: „Prohlédnout celé trio“. Nejsou přidané slevy, recenze ani zdravotní/slimming výsledky.

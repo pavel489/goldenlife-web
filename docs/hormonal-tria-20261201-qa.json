@@ -1,8 +1,7 @@
 {
-  "revision": 2,
-  "source_head": "9f739d0d0483982a6ec86e8925fa4f6b0290314c",
-  "asset_commit": "7d4af16884c373395d1a281a8ea8b8748de2c075",
-  "css_commit": "b19176f0ae12f4e4560ab1cd814f849d1f1d76fe",
+  "revision": 3,
+  "source_head": "61add71e78222d424a8754ccbf42fefd9e33e393",
+  "css_commit": "ae2d92dec63e1f7852fc4872e1834d9435eef478",
   "layouts": 16,
   "detail_openings": 12,
   "offline_cases": 10,
@@ -17,7 +16,7 @@
         "broken": [],
         "duplicateIds": [],
         "rootVisible": true,
-        "images": 11,
+        "images": 9,
         "primary": "#62388e",
         "cartActions": 0
       },
@@ -33,7 +32,7 @@
         "broken": [],
         "duplicateIds": [],
         "rootVisible": true,
-        "images": 11,
+        "images": 9,
         "primary": "#62388e",
         "cartActions": 0
       },
@@ -49,7 +48,7 @@
         "broken": [],
         "duplicateIds": [],
         "rootVisible": true,
-        "images": 11,
+        "images": 9,
         "primary": "#62388e",
         "cartActions": 0
       },
@@ -65,7 +64,7 @@
         "broken": [],
         "duplicateIds": [],
         "rootVisible": true,
-        "images": 11,
+        "images": 9,
         "primary": "#62388e",
         "cartActions": 0
       },
@@ -145,7 +144,7 @@
         "broken": [],
         "duplicateIds": [],
         "rootVisible": true,
-        "images": 11,
+        "images": 9,
         "primary": "#8a6800",
         "cartActions": 0
       },
@@ -161,7 +160,7 @@
         "broken": [],
         "duplicateIds": [],
         "rootVisible": true,
-        "images": 11,
+        "images": 9,
         "primary": "#8a6800",
         "cartActions": 0
       },
@@ -177,7 +176,7 @@
         "broken": [],
         "duplicateIds": [],
         "rootVisible": true,
-        "images": 11,
+        "images": 9,
         "primary": "#8a6800",
         "cartActions": 0
       },
@@ -193,7 +192,7 @@
         "broken": [],
         "duplicateIds": [],
         "rootVisible": true,
-        "images": 11,
+        "images": 9,
         "primary": "#8a6800",
         "cartActions": 0
       },
@@ -423,16 +422,16 @@
       }
     }
   ],
-  "removed_combination_panel": true,
-  "short_icons_per_page": 5,
-  "short_metadata_icons_per_page": 9,
-  "unchanged_photographs_reader_and_source_ids": true,
+  "hero_images_per_long_page": 1,
+  "short_files_byte_identical": true,
+  "scripts_and_sales_copy_unchanged": true,
+  "photo_source_manifest": "docs/hormonal-tria-20261201-photo-sources-v3.json",
   "cms_modified": false,
   "native_bundle_ids": null,
   "files": [
     {
       "path": "web/Golden Life Hormonal GLP-1 Trio/hormonal-glp-1-trio-cz.html",
-      "sha256": "174db3fa26e82eae2bb6818f0669616ef8a13d7ba4804bd6e728e807db67291a"
+      "sha256": "0a00635ab775ee9822056ff098f53ca78deaf02470f5b98eeb0507b71776107b"
     },
     {
       "path": "web/Golden Life Hormonal GLP-1 Trio/maly/hormonal-glp-1-trio-maly-cz.html",
@@ -440,16 +439,11 @@
     },
     {
       "path": "web/Golden Life Hormonal Sleep Trio/hormonal-sleep-trio-cz.html",
-      "sha256": "80a1eeff26ef3a216f11f97d60c81d0c7cdbe7bf675c6a78711e424a8353859c"
+      "sha256": "42fa4558787b2bc12838f269537ff7110c426cd5765d7d49f52ec6a36166b1dc"
     },
     {
       "path": "web/Golden Life Hormonal Sleep Trio/maly/hormonal-sleep-trio-maly-cz.html",
       "sha256": "af18e4e9f4629a6d300f8e81e59542efb2545ebafe83c9279785b90dd1af5b62"
     }
-  ],
-  "limits": [
-    "Snapshot-based fixture QA, not new saved live SKUs",
-    "No clinical approval of combined use or historical claims",
-    "No measured conversion improvement"
   ]
 }

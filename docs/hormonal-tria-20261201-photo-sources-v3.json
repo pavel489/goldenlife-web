@@ -1,0 +1,69 @@
+{
+  "bundle_main_images": [
+    {
+      "key": "glp1",
+      "name": "Hormonal GLP-1 Trio",
+      "catalogue_name": "Hormonal GLP-1 Trio",
+      "guid": "33d23df4-ed64-11f1-b4be-bc241158b559",
+      "url": "https://www.golden-life.cz/hormonal-glp-1-trio/",
+      "main_cdn_name": "718-1_hormonal-glp-1-trio.png?ff=1&x=1024&y=1024&q=85&ts=6b0e9240&sg=38cb01fe",
+      "image_url": "https://cdn.myshoptet.com/usr/www.golden-life.cz/user/shop/big/718-1_hormonal-glp-1-trio.png?ff=1&x=1024&y=1024&q=85&ts=6b0e9240&sg=38cb01fe",
+      "sha256": "318665d13d1e301114eface21d96e3118101ce5fdf7fe0d590ed9a0b7361af72",
+      "size": [
+        1024,
+        1024
+      ],
+      "main_source": "Shoptet product_detail images.isMainImage=true",
+      "visibility": "hidden"
+    },
+    {
+      "key": "sleep",
+      "name": "Hormonal Sleep Trio",
+      "catalogue_name": "Hormonal Seep Trio",
+      "guid": "ff495662-ed63-11f1-960e-bc241158b559",
+      "url": "https://www.golden-life.cz/hormonal-seep-trio/",
+      "main_cdn_name": "715_hormonal-sleep-trio.png?ff=1&x=1024&y=1024&q=85&ts=6b0e92c9&sg=38cb01fe",
+      "image_url": "https://cdn.myshoptet.com/usr/www.golden-life.cz/user/shop/big/715_hormonal-sleep-trio.png?ff=1&x=1024&y=1024&q=85&ts=6b0e92c9&sg=38cb01fe",
+      "sha256": "6ea025006924711aa01dca87054fdd1c10e18f03884c7c26d596b2fe0fc61f96",
+      "size": [
+        1024,
+        1024
+      ],
+      "main_source": "Shoptet product_detail images.isMainImage=true",
+      "visibility": "hidden"
+    }
+  ],
+  "component_main_images": [
+    {
+      "key": "activator",
+      "id": "476",
+      "url": "https://www.golden-life.cz/slim-glp-1-activator-s-berberinem/",
+      "image_url": "https://cdn.myshoptet.com/usr/www.golden-life.cz/user/shop/big/476-3_golden-life-slim-glp-1-activator-s-berberinem---baleni-produktu.png?ff=1&x=1024&y=1024&q=85&ts=6adf20e6&sg=38cb01fe",
+      "sha256": "64ca2946cecf3c8410fe9431bc20cea07e3bed194d99fbbc788e82321506c6e9"
+    },
+    {
+      "key": "sleep",
+      "id": "57",
+      "url": "https://www.golden-life.cz/good-sleep-night-burn/",
+      "image_url": "https://cdn.myshoptet.com/usr/www.golden-life.cz/user/shop/big/57-1_good-sleep-and-night-burn-doza-tabletky.png?ff=1&x=1024&y=1024&q=85&ts=6ad0eda2&sg=38cb01fe",
+      "sha256": "6b4bb8dc8bc95d14549a405ffc3ff91f49088b11b1dff4654acaee186df90a1e"
+    },
+    {
+      "key": "drink",
+      "id": "635",
+      "url": "https://www.golden-life.cz/hormonal-balance-nocni-glp-1-drink/",
+      "image_url": "https://cdn.myshoptet.com/usr/www.golden-life.cz/user/shop/big/635-1_box-komplet-peptides.png?ff=1&x=1024&y=1024&q=85&ts=6ace0dbd&sg=38cb01fe",
+      "sha256": "4faa008779ac9c46576c33c387142f630af3981f66f7fb643f020be1968078b6"
+    },
+    {
+      "key": "woman",
+      "id": "644",
+      "url": "https://www.golden-life.cz/woman-hormonal-balance/",
+      "image_url": "https://cdn.myshoptet.com/usr/www.golden-life.cz/user/shop/big/644-1_golden-life-woman-hormonal-balance---baleni-produktu.png?ff=1&x=1024&y=1024&q=85&ts=6abfc83e&sg=38cb01fe",
+      "sha256": "46586ffb2f92425870764d77bba5235606544842a8cdaa16534834352edbf041"
+    }
+  ],
+  "method": "Bundles: exact Shoptet GUID + images.isMainImage=true. Components: freshly fetched public native gallery a.p-main-image href + exact native productId. Original bytes visually inspected.",
+  "catalogue_name_note": "Sleep product is named Hormonal Seep Trio in Shoptet. The requested customer-facing Sleep name is preserved in Git; catalogue was not renamed.",
+  "native_ids_note": "Variant codes and CDN filename prefixes are not treated as verified native product IDs. Purchase wiring unchanged."
+}
