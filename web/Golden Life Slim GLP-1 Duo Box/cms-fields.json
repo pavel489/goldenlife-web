@@ -1,0 +1,124 @@
+{
+  "product_id": 491,
+  "product_guid": "63205b24-a38a-11f0-ac56-22603977240c",
+  "source_language": "cs",
+  "changes": {
+    "sk": {
+      "name": "Slim GLP-1 Duo Box",
+      "appendix": "",
+      "description": "web/Golden Life Slim GLP-1 Duo Box/Golden-Life-Slim-GLP-1-Duo-Box-sk.html",
+      "shortDescription": "web/Golden Life Slim GLP-1 Duo Box/maly/Golden-Life-Slim-GLP-1-Duo-Box-maly-sk.html"
+    },
+    "de": {
+      "name": "Slim GLP-1 Duo Box",
+      "appendix": "",
+      "description": "web/Golden Life Slim GLP-1 Duo Box/Golden-Life-Slim-GLP-1-Duo-Box-de.html",
+      "shortDescription": "web/Golden Life Slim GLP-1 Duo Box/maly/Golden-Life-Slim-GLP-1-Duo-Box-maly-de.html"
+    },
+    "en": {
+      "name": "Slim GLP-1 Duo Box",
+      "appendix": "",
+      "description": "web/Golden Life Slim GLP-1 Duo Box/Golden-Life-Slim-GLP-1-Duo-Box-en.html",
+      "shortDescription": "web/Golden Life Slim GLP-1 Duo Box/maly/Golden-Life-Slim-GLP-1-Duo-Box-maly-en.html"
+    }
+  },
+  "files": [
+    {
+      "lang": "sk",
+      "field": "description",
+      "path": "web/Golden Life Slim GLP-1 Duo Box/Golden-Life-Slim-GLP-1-Duo-Box-sk.html",
+      "sha256": "3d5b8382ee0bc8782c651bfe56d9cbbeb0ba556e994f6960f442e02ed4cabfba",
+      "source_sha256": "830e821b90abf1d0cd21e12f08c5437a8a9849c167d152c59cf00ed274cc28f4"
+    },
+    {
+      "lang": "sk",
+      "field": "shortDescription",
+      "path": "web/Golden Life Slim GLP-1 Duo Box/maly/Golden-Life-Slim-GLP-1-Duo-Box-maly-sk.html",
+      "sha256": "f7d3ff0894451e95da9fdcbb2e8cacdd6908780cd2d3c7deb649176638010f42",
+      "source_sha256": "2e9fd3c2c0b905172f8e4467f4bff4c7542b536b19b7bfa669fa24bf13c86a5f"
+    },
+    {
+      "lang": "de",
+      "field": "description",
+      "path": "web/Golden Life Slim GLP-1 Duo Box/Golden-Life-Slim-GLP-1-Duo-Box-de.html",
+      "sha256": "d1313b97d1fb2c96c2da7ae311884f1ec8dc891626af65d3bafae17cca02f0a1",
+      "source_sha256": "830e821b90abf1d0cd21e12f08c5437a8a9849c167d152c59cf00ed274cc28f4"
+    },
+    {
+      "lang": "de",
+      "field": "shortDescription",
+      "path": "web/Golden Life Slim GLP-1 Duo Box/maly/Golden-Life-Slim-GLP-1-Duo-Box-maly-de.html",
+      "sha256": "e6d8a17ee8ffcceea996a7d9bb27e89960f8aa3dca6d9bd33853682ac802c3bb",
+      "source_sha256": "2e9fd3c2c0b905172f8e4467f4bff4c7542b536b19b7bfa669fa24bf13c86a5f"
+    },
+    {
+      "lang": "en",
+      "field": "description",
+      "path": "web/Golden Life Slim GLP-1 Duo Box/Golden-Life-Slim-GLP-1-Duo-Box-en.html",
+      "sha256": "9fc2beb691c61120309cd6f50a47a1b5651181f491f9f954e7520186a3396796",
+      "source_sha256": "830e821b90abf1d0cd21e12f08c5437a8a9849c167d152c59cf00ed274cc28f4"
+    },
+    {
+      "lang": "en",
+      "field": "shortDescription",
+      "path": "web/Golden Life Slim GLP-1 Duo Box/maly/Golden-Life-Slim-GLP-1-Duo-Box-maly-en.html",
+      "sha256": "d124746dfbaae77c09bfb8e402ae61f560c28336456fccff546ee4dcf62b9f08",
+      "source_sha256": "2e9fd3c2c0b905172f8e4467f4bff4c7542b536b19b7bfa669fa24bf13c86a5f"
+    },
+    {
+      "lang": "cs",
+      "field": "description",
+      "path": "web/Golden Life Slim GLP-1 Duo Box/Golden-Life-Slim-GLP-1-Duo-Box-cz.html",
+      "sha256": "830e821b90abf1d0cd21e12f08c5437a8a9849c167d152c59cf00ed274cc28f4",
+      "source_sha256": "830e821b90abf1d0cd21e12f08c5437a8a9849c167d152c59cf00ed274cc28f4"
+    },
+    {
+      "lang": "cs",
+      "field": "shortDescription",
+      "path": "web/Golden Life Slim GLP-1 Duo Box/maly/Golden-Life-Slim-GLP-1-Duo-Box-maly-cz.html",
+      "sha256": "2e9fd3c2c0b905172f8e4467f4bff4c7542b536b19b7bfa669fa24bf13c86a5f",
+      "source_sha256": "2e9fd3c2c0b905172f8e4467f4bff4c7542b536b19b7bfa669fa24bf13c86a5f"
+    }
+  ],
+  "qa": {
+    "sk": {
+      "widths": [
+        1280,
+        768,
+        1024,
+        390
+      ],
+      "reader_pointer_actions": 10,
+      "decoded_main_description_images": 10,
+      "native_price": "€112",
+      "native_id": 491,
+      "short_label_280px_overflow": false
+    },
+    "de": {
+      "widths": [
+        1280,
+        768,
+        1024,
+        390
+      ],
+      "reader_pointer_actions": 10,
+      "decoded_main_description_images": 10,
+      "native_price": "€112",
+      "native_id": 491,
+      "short_label_280px_overflow": false
+    },
+    "en": {
+      "widths": [
+        1280,
+        768,
+        1024,
+        390
+      ],
+      "reader_pointer_actions": 10,
+      "decoded_main_description_images": 10,
+      "native_price": "€112",
+      "native_id": 491,
+      "short_label_280px_overflow": false
+    }
+  }
+}
