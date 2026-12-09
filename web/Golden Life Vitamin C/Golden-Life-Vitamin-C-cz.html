@@ -77,7 +77,7 @@
 <h3 class="barvaruzova">Objednejte nyní</h3>
 <span>390 Kč</span></div>
 <p><strong>Balení:</strong> 90 tobolek | <strong>Stačí na:</strong> 90 dní</p>
-<a href="#content" class="cta-button" style="display: inline-block; text-decoration: none;">K objednání</a>
+<button type="button" class="cta-button" data-gl-native-cart="84" aria-label="Přidat Vitamín C do košíku" disabled>K objednání</button>
 <p class="cta-availability">✓ Skladem</p>
 </div>
 </div>
@@ -111,3 +111,14 @@
 </div>
 </div>
 </div>
+<script id="gl-84-cta-native-cart">(function(){'use strict';
+var root=document.querySelector('#special-popis[data-gl-vitamin-c-long="v3"]');
+var cta=root&&root.querySelector('button[data-gl-native-cart="84"]');
+if(!cta||cta.dataset.glCartReady)return;cta.dataset.glCartReady='true';
+var busy=false,pending=false,timer=null;
+function nativeButton(){var f=document.querySelector('form#product-detail-form');var id=f&&f.querySelector('input[name="productId"]');var b=f&&f.querySelector('button[type="submit"][data-testid="buttonAddToCart"]');return id&&id.value==='84'&&b&&b.form===f&&!b.disabled&&b.getAttribute('aria-disabled')!=='true'&&b.getClientRects().length?b:null;}
+function sync(){pending=false;if(!root.isConnected){observer.disconnect();clearTimeout(timer);return;}var off=busy||!nativeButton();if(cta.disabled!==off)cta.disabled=off;var a=String(off);if(cta.getAttribute('aria-disabled')!==a)cta.setAttribute('aria-disabled',a);cta.style.opacity=off?'0.55':'';cta.style.cursor=off?'not-allowed':'';cta.title=off&&!busy?'Produkt nyní nelze přidat do košíku.':'';}
+function schedule(){if(!pending){pending=true;queueMicrotask(sync);}}
+cta.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();if(busy)return;var b=nativeButton();if(!b){sync();return;}busy=true;cta.setAttribute('aria-busy','true');sync();try{b.click();}finally{timer=setTimeout(function(){busy=false;cta.removeAttribute('aria-busy');sync();},1200);}});
+var observer=new MutationObserver(schedule);observer.observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['disabled','aria-disabled','value','id']});document.addEventListener('input',schedule,true);document.addEventListener('change',schedule,true);window.addEventListener('pagehide',function(){observer.disconnect();clearTimeout(timer);},{once:true});sync();
+})();</script>
