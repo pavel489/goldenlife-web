@@ -1,0 +1,138 @@
+{
+  "model": "gpt-6.1-sol",
+  "revision_2": {"scope": "Requester-directed GLP-1 design correction; no shop/category administration or publication", "hero_crop_original_pixels": [260,240,1410,1630], "photo_mask": "Rectangle, radius 0, natural ratio, contain; caption outside photo", "GLP1_Violet_Deep": "#62388E", "GLP1_Violet_Soft": "#98539C", "package_colours": "Preserved, not recoloured", "paid_generation_cost_CZK": 0},
+  "revision_3": {
+  "scope": "Reference-led visual revision; local draft only, no publication or catalogue changes",
+  "design_source": "https://www.golden-life.cz/slim-glp-1-activator-s-berberinem/",
+  "reference_inspection": "Rendered custom product description viewed at desktop and mobile widths; actual HTML, source hero styles and computed design metrics inspected",
+  "source_metrics": {
+    "container_width": 1100,
+    "hero_background": "#FFFFFF",
+    "hero_padding": 40,
+    "hero_gap": 30,
+    "hero_radius": 20,
+    "desktop_columns": "1.5fr .8fr",
+    "headline_colours": [
+      "#62388E",
+      "#2D3A46"
+    ],
+    "product_panel_gradient": [
+      "#F6F0FA",
+      "#E7D9F0"
+    ],
+    "panel_radius": 16,
+    "cta_colour": "#368224"
+  },
+  "adaptation": [
+    "Original trio photo kept rectangular at natural ratio; no arched mask",
+    "Product-specific health claims, reviews, price and dose not copied to the trio",
+    "Original bottle/container outline icons replace physiological benefit icons to avoid implying unverified effects",
+    "Caption and note on pale panel use existing Charcoal token for readable contrast"
+  ],
+  "reference_logo": {
+    "url": "https://cdn.myshoptet.com/usr/www.golden-life.cz/user/logos/logo-web-1.png",
+    "file": "assets/golden-life-reference.png",
+    "sha256": "e2d765635b71835d370f25b82f23d197202ba821cb85c83a19094caabf89985a"
+  },
+  "model": "gpt-6.1-sol",
+  "paid_generation_cost_CZK": 0,
+  "model_runtime_cost": "Not provided by runtime"
+},
+  "revision_4": {
+  "scope": "Only the indicated hero list replaced with three effect pictograms and an internal-review note. All other HTML is unchanged from v3.",
+  "benefits": [
+    "Chutě pod kontrolou",
+    "Delší pocit sytosti",
+    "Podpora metabolismu"
+  ],
+  "claim_status": "UNVERIFIED FOR TRIO; internal concepts, not approved for publication",
+  "claim_source": "Existing reference Activator hero; use there does not establish approval for this bundle.",
+  "approved_wording_in_exact_trio_product_file": "Not available in supplied product sources. No invented approved alternative.",
+  "icons": [
+    {
+      "file": "assets/effect-appetite.png",
+      "url": "https://cdn.myshoptet.com/usr/www.golden-life.cz/user/documents/upload/piktogramy/piktogramy-bez/slim-fialova.png",
+      "sha256": "2fb1ad76976f4666daaf7e71d07ae46d0f17cb4907b0ccdea4020b1834474f2b"
+    },
+    {
+      "file": "assets/effect-metabolism.png",
+      "url": "https://cdn.myshoptet.com/usr/www.golden-life.cz/user/documents/upload/piktogramy/piktogramy-bez/spalovanii-fialova.png",
+      "sha256": "df4fab94d2ba2e3ad1ccac45beb215028ff0f9021476f6593e953ee77b662870"
+    },
+    {
+      "file": "assets/effect-satiety.svg",
+      "url": null,
+      "sha256": "69d391cee1629dd4f2cf7b26afeb03f3c20a9fcdddab927f4bec10d95c0ab68e"
+    }
+  ],
+  "satiety_icon_adaptation": "The source sytost-fialova.png visibly contains a running person, not a stomach. It was inspected but not used. A new editable stomach SVG was drawn in matching violet outline style, not represented as an existing official asset.",
+  "no_external_changes": true,
+  "paid_generation_cost_CZK": 0,
+  "model": "gpt-6.1-sol"
+},
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/typehaus/metropolis/main/dist/ttf/Metropolis-Regular.ttf",
+      "file": "assets/Metropolis-Regular.ttf",
+      "sha256": "3e6dbf17949a34f0845226e694b22f8ac328b8e89372204c4655196167fff1a4"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/typehaus/metropolis/main/dist/ttf/Metropolis-SemiBold.ttf",
+      "file": "assets/Metropolis-SemiBold.ttf",
+      "sha256": "0c3bd69061f79fd325fbb77b84f4d10c9165ee822edd337e5a54dbbb205c65ec"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/typehaus/metropolis/main/dist/ttf/Metropolis-Bold.ttf",
+      "file": "assets/Metropolis-Bold.ttf",
+      "sha256": "1f5edf6dc3695d6600dc71fa56ebf7934f91e9faf66c475f3e944c14d91095c6"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/typehaus/metropolis/main/license.md",
+      "file": "assets/Metropolis-LICENSE.md",
+      "sha256": "7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c"
+    },
+    {
+      "url": "https://cdn.myshoptet.com/usr/www.golden-life.cz/user/logos/golden-life-logo-d49f00.png",
+      "file": "assets/golden-life.png",
+      "sha256": "929f4e6ed7502105755e7be499ee8f63c8d3f7e42be85afef2d80e7def17c6f4"
+    },
+    {
+      "file": "assets/trio-original.jpg",
+      "source": "Requester photograph img_5353ff3dfb08.jpeg",
+      "initial_v1_crop_pixels_original": {
+        "trio": [
+          220,
+          220,
+          1400,
+          1690
+        ],
+        "activator": [
+          285,
+          1090,
+          585,
+          1570
+        ],
+        "booster": [
+          665,
+          1080,
+          915,
+          1570
+        ],
+        "shake": [
+          880,
+          880,
+          1350,
+          1570
+        ]
+      },
+      "image_size": [
+        1536,
+        2048
+      ]
+    }
+  ],
+  "brand_reference": "Golden Life manual v2.1; RULES.md; visual-identity.md",
+  "paid_generation_cost": 0,
+  "status": "Design draft, not published. Bundle contents, shaker inclusion, price, dose and purchase destination require confirmation.",
+  "claims": "Revision 4: three effect statements and supporting lines are unverified internal proposals copied from the Activator reference hero; not approved for the full trio. See CLAIMS-REVIEW.md. No disease-treatment or timed/numeric weight-loss promises are used."
+}
