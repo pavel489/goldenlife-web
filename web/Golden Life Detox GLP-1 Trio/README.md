@@ -18,3 +18,13 @@ Model: gpt-6.1-sol. Bez placeného generování a hostingu. Cena modelového pro
 - shake-cappuccino: https://www.golden-life.cz/svacinka-slim-glp-1-shake-s-prichuti-cappuccino/
 
 V obou popisech byly změněny pouze tři příslušné zdrojové adresy obrázků; ostatní HTML, piktogramy, texty a styly byly zachovány. Balíček má v katalogu skrytou viditelnost a jeho veřejná URL vrací 404, proto jeho novou nahranou hlavní fotografii nebylo možné získat veřejnou cestou. Původní společná fotografie zůstává beze změny do dodání přímé adresy obrázku. Žádné zveřejnění produktu ani zásah do živého e-shopu nebyl proveden.
+
+
+## Oprava podle tří screenshotů
+- Dlouhý hero i sekce „zblízka“ již neobsahují původní telefonní momentku. Na přesně ověřené stránce `/detox-glp-1-trio/` přebírají první nativní obrázek z `#main-slider`, mimo samotný popis. Ověřují canonical, nativní H1, číselné productId a odpovídající ID souboru. Jiný produkt ani vlastní vnořené obrázky nesmějí být zdrojem. Žádné čtení cen, žádné změny nákupního formuláře, žádná síťová API volání.
+- Veřejná stránka balíčku při opravě stále vrací 404. Skutečná aktuální hlavní fotka balíčku a její produkční propojení proto NEJSOU ověřené. Přebírání obrázku je testované na označené testovací hostitelské stránce s reálnými fotografiemi; není to důkaz spuštění na skrytém produktu. Pokud vložení přes editor odstraní script nebo chybí nativní galerie, přebírání nepoběží.
+- Samostatný náhled bez nativní galerie používá pouze náhradní kompozici čtyř autentických hlavních packshotů. Není vydávána za uživatelem nahraný hlavní obrázek balíčku.
+- „Zblízka“ má tři požadované výhody s piktogramy místo opakovaných ikon lahviček. Výhody „Chutě pod kontrolou“, „Delší pocit sytosti“ a „Podpora metabolismu“ zůstávají pracovními zdravotními tvrzeními k ověření, nikoli nově schválenými tvrzeními pro celé trio. Z dostupného souboru pro celý tento balíček není doloženo schválené náhradní znění; nelze je vymyslet ani tvrzení schválit změnou designu.
+- Přehledy mají čtyři skutečné produktové obrázky včetně šejkru; dlouhý přehled má čtyři karty vedle sebe na počítači, dvě na řádek na telefonu. Krátký přehled má čtyři vedle sebe. Odstraněny popisné věty o barvě obalu a potlačeny zděděné pomlčky/odrážky. Žádný nový slib dárku nebo ceny.
+- Použit model gpt-6.1-sol pro HTML/CSS/JavaScript a testy; obrázky nejsou AI generované. Náklady na obrazovou generaci: 0 USD. Zdroj šejkru: první nativní obrázek samostatného produktu, ověřené productId 558.
+- Jde o předání zdrojů do GitHub main, nikoli změnu živého e-shopu.
