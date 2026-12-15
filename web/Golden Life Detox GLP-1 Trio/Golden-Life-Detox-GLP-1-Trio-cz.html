@@ -19,6 +19,33 @@
 @media (prefers-reduced-motion:reduce){[data-gldt-long]{scroll-behavior:auto}[data-gldt-long] *,[data-gldt-long] *::before,[data-gldt-long] *::after{transition:none!important}}
 
 [data-gldt-long]{display:block;width:100%;max-width:1100px;margin:0 auto;isolation:isolate}[data-gldt-long] .gldt-legal{margin-top:30px;border-top:1px solid #ece7f1;padding-top:20px;font-size:11px;line-height:1.7;color:#5A6570}[data-gldt-long] .gldt-main-title{display:block}
+
+/* Requested correction: native bundle main photo, actual benefit icons, four product cards. */
+[data-gldt-long] [hidden]{display:none!important}
+[data-gldt-long] [data-gldt-native-main]{min-width:0;background:#fff}
+[data-gldt-long] [data-gldt-native-main] img{width:100%;height:auto;object-fit:contain;max-height:none}
+[data-gldt-long] .hero-list,[data-gldt-long] .hero-list li{list-style:none!important;background-image:none!important}
+[data-gldt-long] .hero-list li::before,[data-gldt-long] .hero-list li::after{content:none!important;display:none!important}
+[data-gldt-long] .hero-list li::marker{content:""!important}
+[data-gldt-long] .overview-grid{grid-template-columns:minmax(0,1fr);align-content:center}
+[data-gldt-long] .overview .benefit-card{display:flex;flex-direction:row;align-items:center;justify-content:flex-start;gap:18px;text-align:left;min-height:110px;padding:24px}
+[data-gldt-long] .benefit-card img{width:54px;height:54px;flex-shrink:0;object-fit:contain;margin:0}
+[data-gldt-long] .benefit-card strong{display:block;font-size:17px;line-height:1.4}
+[data-gldt-long] .benefit-card span{display:block;font-size:12px;line-height:1.6;margin-top:5px}
+[data-gldt-long] .component-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+[data-gldt-long] .component{min-width:0;display:block}
+[data-gldt-long] .component-photo{height:250px;padding:20px}
+[data-gldt-long] .component-body{padding:22px 18px;min-width:0}
+[data-gldt-long] .component-body h3{font-size:17px;line-height:1.45;margin:0}
+[data-gldt-long] .component-body p.category{font-size:9px;line-height:1.6;margin:0 0 8px}
+[data-gldt-long] .component-body,[data-gldt-long] .component-body *{text-decoration:none!important}
+#special-popis[data-gldt-long] .component-section{width:100%;max-width:none;padding-inline:0;margin-inline:0}
+#special-popis[data-gldt-long] .component-section>h2{font-size:28px!important;line-height:1.25!important;color:var(--violet)!important;margin:0 0 24px!important}
+#special-popis[data-gldt-long] .component-photo{display:flex;align-items:center;justify-content:center;overflow:hidden}
+#special-popis[data-gldt-long] .component-photo img{width:auto!important;height:100%!important;max-width:none!important;max-height:100%!important;object-fit:contain!important;flex-shrink:0}
+#special-popis[data-gldt-long] .component-body *::before,#special-popis[data-gldt-long] .component-body *::after{content:none!important;display:none!important}
+#special-popis[data-gldt-long] .component-body h3{overflow-wrap:normal!important;word-break:normal!important;text-decoration:none!important}
+@media(max-width:767px){[data-gldt-long] .component-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}[data-gldt-long] .component-photo{height:190px;padding:12px}[data-gldt-long] .component-body{padding:16px 12px}[data-gldt-long] .component-body h3{font-size:14px}[data-gldt-long] .component-body p.category{font-size:8px}[data-gldt-long] .overview .benefit-card{gap:14px;padding:20px 16px;min-height:105px}[data-gldt-long] .benefit-card strong{font-size:15px}[data-gldt-long] .benefit-card span{font-size:11px}}
 </style>
 <div id="special-popis" data-gl-product data-gl-layout="detox-glp-1-trio" data-gl-theme="glp-1" data-gldt-long>
 <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
@@ -43,7 +70,7 @@
     </div>
     <div class="hero-visual">
       <p class="visual-name"><strong>Detox GLP-1</strong>trio Golden Life</p>
-      <figure class="photo-shell"><img class="hero-photo" src="https://cdn.jsdelivr.net/gh/pavel489/goldenlife-web@9a49f9a15aa7ae4f732533fa9f680177db15a30e/previews/detox-glp1-trio/assets/trio.webp" alt="Celá trojice originálních produktů Golden Life: Activator, Slim &amp; Detox booster a Shake; na velkém balení stojí fialový šejkr." width="1000" height="1209" fetchpriority="high"><figcaption>Detox GLP-1 trio Golden Life</figcaption></figure>
+      <figure class="photo-shell" data-gldt-native-main data-gldt-main-state="fallback"><img data-gldt-main-fallback src="https://raw.githubusercontent.com/pavel489/goldenlife-web/f5f11805f00a7f4ff40c5f2a0cb05063cb05cc02/assets/detox-glp1-trio/detox-glp1-trio-product-preview.png" width="1800" height="1050" alt="Produktový náhled: Activator, Slim &amp; Detox booster, Shake cappuccino a šejkr." fetchpriority="high"><figcaption>Detox GLP-1 trio Golden Life</figcaption></figure>
       <p class="visual-pack"><strong>3 produkty · 1 trio</strong><br>Activator · booster · Shake</p>
       <p class="visual-note">Trio tvoří Activator, booster a Shake.</p>
     </div>
@@ -54,21 +81,21 @@
     <p>Dávkování a upozornění vždy vycházejí z obalu konkrétního produktu.</p>
     <h2 class="overview-title">Detox GLP-1 trio zblízka</h2>
     <div class="overview">
-      <figure class="overview-photo"><img src="https://cdn.jsdelivr.net/gh/pavel489/goldenlife-web@9a49f9a15aa7ae4f732533fa9f680177db15a30e/previews/detox-glp1-trio/assets/trio.webp" width="1000" height="1209" alt="Obdélníkový detail celého Detox GLP-1 tria bez obloukového ořezu." loading="lazy"><figcaption>Activator, Slim &amp; Detox booster a Slim GLP-1 Shake.</figcaption></figure>
-      <div class="overview-grid">
-        <a class="info-card" href="#gldt-activator"><svg aria-hidden="true"><use href="#gldt-icon-activator"/></svg><strong>GLP-1 Activator<br>+ Berberine</strong><span>Prohlédnout produkt</span></a>
-        <a class="info-card" href="#gldt-booster"><svg aria-hidden="true"><use href="#gldt-icon-booster"/></svg><strong>Slim &amp; Detox<br>booster</strong><span>Prohlédnout produkt</span></a>
-        <a class="info-card" href="#gldt-shake"><svg aria-hidden="true"><use href="#gldt-icon-shake"/></svg><strong>Slim GLP-1<br>Shake</strong><span>Prohlédnout produkt</span></a>
-        <div class="info-card shaker-note"><svg aria-hidden="true"><use href="#gldt-icon-shaker"/></svg><strong>Šejkr na fotografii</strong><span>Pomůcka pro přípravu nápoje.</span></div>
+      <figure class="overview-photo" data-gldt-native-main data-gldt-main-state="fallback"><img data-gldt-main-fallback src="https://raw.githubusercontent.com/pavel489/goldenlife-web/f5f11805f00a7f4ff40c5f2a0cb05063cb05cc02/assets/detox-glp1-trio/detox-glp1-trio-product-preview.png" width="1800" height="1050" alt="Produktový náhled: Activator, Slim &amp; Detox booster, Shake cappuccino a šejkr." loading="lazy"><figcaption>Activator, Slim &amp; Detox booster a Slim GLP-1 Shake.</figcaption></figure>
+      <div class="overview-grid" aria-label="Výhody s piktogramy">
+        <div class="info-card benefit-card"><img src="https://cdn.jsdelivr.net/gh/pavel489/goldenlife-web@9a49f9a15aa7ae4f732533fa9f680177db15a30e/previews/detox-glp1-trio/assets/effect-appetite.png" width="54" height="54" alt="" aria-hidden="true"><div><strong>Chutě pod kontrolou</strong><span>Méně lákání mezi jídly.</span></div></div>
+        <div class="info-card benefit-card"><img src="https://cdn.jsdelivr.net/gh/pavel489/goldenlife-web@9a49f9a15aa7ae4f732533fa9f680177db15a30e/previews/detox-glp1-trio/assets/effect-satiety.svg" width="54" height="54" alt="" aria-hidden="true"><div><strong>Delší pocit sytosti</strong><span>Spokojenost po jídle na déle.</span></div></div>
+        <div class="info-card benefit-card"><img src="https://cdn.jsdelivr.net/gh/pavel489/goldenlife-web@9a49f9a15aa7ae4f732533fa9f680177db15a30e/previews/detox-glp1-trio/assets/effect-metabolism.png" width="54" height="54" alt="" aria-hidden="true"><div><strong>Podpora metabolismu</strong><span>Součást tvé každodenní rutiny.</span></div></div>
       </div>
     </div>
   </section>
   <section class="section component-section" aria-labelledby="components-title">
     <h2 id="gldt-components-title">Co tvoří naše trio</h2>
     <div class="component-grid">
-      <article class="component" id="gldt-activator"><div class="component-photo"><img src="https://cdn.myshoptet.com/usr/www.golden-life.cz/user/shop/big/476-3_golden-life-slim-glp-1-activator-s-berberinem---baleni-produktu.png?ff=1&amp;x=1024&amp;y=1024&amp;q=85&amp;ts=6adf20e6&amp;sg=38cb01fe" width="300" height="480" loading="lazy" alt="Originální lahvička Slim GLP-1 Activator + Berberine se zlatým víčkem."></div><div class="component-body"><p class="category">PRVNÍ SOUČÁST TRIA</p><h3>Slim GLP-1 Activator<br>+ Berberine</h3><p>Fialová lahvička se zlatým víčkem. Produkt poznáš podle názvu Activator + Berberine na etiketě.</p></div></article>
-      <article class="component" id="gldt-booster"><div class="component-photo"><img src="https://cdn.myshoptet.com/usr/www.golden-life.cz/user/shop/big/174-2_detox-pozadi.png?ff=1&amp;x=1024&amp;y=1024&amp;q=85&amp;ts=6a18183b&amp;sg=38cb01fe" width="250" height="490" loading="lazy" alt="Originální lahvička Slim &amp; Detox booster s růžovou etiketou."></div><div class="component-body"><p class="category">DRUHÁ SOUČÁST TRIA</p><h3>Slim &amp; Detox<br>booster</h3><p>Růžová etiketa odlišuje tuto součást od ostatních balení. Její skutečná barva zůstává zachovaná.</p></div></article>
-      <article class="component" id="gldt-shake"><div class="component-photo"><img src="https://cdn.myshoptet.com/usr/www.golden-life.cz/user/shop/big/547-12_shake-coppuccino.png?ff=1&amp;x=1024&amp;y=1024&amp;q=85&amp;ts=6a2fbba5&amp;sg=38cb01fe" width="470" height="690" loading="lazy" alt="Originální velké bílé balení Slim GLP-1 Shake s fialovou etiketou."></div><div class="component-body"><p class="category">TŘETÍ SOUČÁST TRIA</p><h3>Slim GLP-1<br>Shake</h3><p>Velké bílé balení s fialovou etiketou. Doplňuje Activator a Slim &amp; Detox booster.</p></div></article>
+      <article class="component" id="gldt-activator"><div class="component-photo"><img src="https://cdn.myshoptet.com/usr/www.golden-life.cz/user/shop/big/476-3_golden-life-slim-glp-1-activator-s-berberinem---baleni-produktu.png?ff=1&amp;x=1024&amp;y=1024&amp;q=85&amp;ts=6adf20e6&amp;sg=38cb01fe" width="300" height="480" loading="lazy" alt="Originální lahvička Slim GLP-1 Activator + Berberine se zlatým víčkem."></div><div class="component-body"><p class="category">PRVNÍ SOUČÁST TRIA</p><h3>Slim GLP-1 Activator<br>+ Berberine</h3></div></article>
+      <article class="component" id="gldt-booster"><div class="component-photo"><img src="https://cdn.myshoptet.com/usr/www.golden-life.cz/user/shop/big/174-2_detox-pozadi.png?ff=1&amp;x=1024&amp;y=1024&amp;q=85&amp;ts=6a18183b&amp;sg=38cb01fe" width="250" height="490" loading="lazy" alt="Originální lahvička Slim &amp; Detox booster s růžovou etiketou."></div><div class="component-body"><p class="category">DRUHÁ SOUČÁST TRIA</p><h3>Slim &amp; Detox<br>booster</h3></div></article>
+      <article class="component" id="gldt-shake"><div class="component-photo"><img src="https://cdn.myshoptet.com/usr/www.golden-life.cz/user/shop/big/547-12_shake-coppuccino.png?ff=1&amp;x=1024&amp;y=1024&amp;q=85&amp;ts=6a2fbba5&amp;sg=38cb01fe" width="470" height="690" loading="lazy" alt="Originální velké bílé balení Slim GLP-1 Shake s fialovou etiketou."></div><div class="component-body"><p class="category">TŘETÍ SOUČÁST TRIA</p><h3>Slim GLP-1<br>Shake</h3></div></article>
+      <article class="component" id="gldt-shaker"><div class="component-photo"><img src="https://cdn.myshoptet.com/usr/www.golden-life.cz/user/shop/big/558-2_shaker-glp1.jpg?ff=1&amp;x=1024&amp;y=1024&amp;q=85&amp;ts=6a421c0c&amp;sg=38cb01fe" width="500" height="750" loading="lazy" alt="Slim GLP-1 Shaker – fialový šejkr."></div><div class="component-body"><p class="category">PŘÍSLUŠENSTVÍ</p><h3>Slim GLP-1<br>Shaker</h3></div></article>
     </div>
   </section>
   <section class="section faq" id="gldt-otazky" aria-labelledby="faq-title">
@@ -83,3 +110,83 @@
 
 <div class="gldt-legal"><p>Doplněk stravy. Není náhradou pestré a vyvážené stravy. Nepřekračujte doporučenou denní dávku. Uchovávejte mimo dosah dětí.</p></div>
 </div>
+
+<script data-gldt-native-main-script>
+/* Product-local, read-only native main-photo binding. No API, prices, cart or shop writes. */
+(function () {
+  'use strict';
+  const root = document.querySelector('[data-gldt-long][data-gl-layout="detox-glp-1-trio"]');
+  if (!root || root.__gldtMainPhotoStarted) return;
+  root.__gldtMainPhotoStarted = true;
+  const targets = Array.from(root.querySelectorAll('[data-gldt-native-main]'));
+  let pending = false;
+  function nativeMain() {
+    const canonical = document.querySelector('link[rel="canonical"]');
+    const form = document.querySelector('#product-detail-form');
+    const id = form && form.querySelector('input[name="productId"]')?.value;
+    const heading = Array.from(document.querySelectorAll('h1')).find(el => !el.closest('[data-gldt-long],[data-gldt-short]'));
+    if (!canonical || !heading || !/^\d+$/.test(id || '')) return null;
+    let product;
+    try { product = new URL(canonical.href); } catch (_) { return null; }
+    if (product.origin !== 'https://www.golden-life.cz' || product.pathname !== '/detox-glp-1-trio/') return null;
+    if (!/detox\s+glp[ -]?1\s+trio/i.test(heading.textContent)) return null;
+    const gallery = document.querySelector('#main-slider');
+    if (!gallery || root.contains(gallery)) return null;
+    const first = Array.from(gallery.querySelectorAll('img')).find(el => !el.closest('.splide__slide--clone,[data-gldt-long],[data-gldt-short]'));
+    if (!first) return null;
+    const options = [first.closest('a')?.href, first.currentSrc, first.getAttribute('src')];
+    for (const candidate of options) {
+      if (!candidate) continue;
+      try {
+        const url = new URL(candidate, document.baseURI);
+        const validHost = (url.origin === 'https://cdn.myshoptet.com' && url.pathname.startsWith('/usr/www.golden-life.cz/user/shop/')) || (url.origin === 'https://www.golden-life.cz' && url.pathname.startsWith('/user/shop/'));
+        const imageId = url.pathname.match(/\/(?:big|orig)\/(\d+)(?:[-_.])/);
+        if (validHost && imageId && imageId[1] === id) return url.href;
+      } catch (_) { /* Invalid/missing sources never replace the explicit preview fallback. */ }
+    }
+    return null;
+  }
+  function reset(target) {
+    target.querySelector('[data-gldt-bound-main]')?.remove();
+    target.querySelector('[data-gldt-main-fallback]').hidden = false;
+    target.dataset.gldtMainState = 'fallback';
+  }
+  function sync() {
+    pending = false;
+    if (!document.documentElement.contains(root)) return;
+    const url = nativeMain();
+    for (const target of targets) {
+      if (!url) { if (target.dataset.gldtMainState !== 'fallback') reset(target); continue; }
+      let image = target.querySelector('[data-gldt-bound-main]');
+      if (image && image.getAttribute('src') === url) continue;
+      if (!image) {
+        image = document.createElement('img');
+        image.setAttribute('data-gldt-bound-main', '');
+        image.alt = 'Detox GLP-1 trio Golden Life – hlavní produktový obrázek';
+        image.decoding = 'async';
+        image.loading = 'eager';
+        image.hidden = true;
+        target.prepend(image);
+      }
+      const current = image;
+      image.onload = function () {
+        if (!current.naturalWidth || current.getAttribute('src') !== url || nativeMain() !== url) return;
+        current.hidden = false;
+        target.querySelector('[data-gldt-main-fallback]').hidden = true;
+        target.dataset.gldtMainState = 'native';
+      };
+      image.onerror = function () { if (current.getAttribute('src') === url) reset(target); };
+      target.dataset.gldtMainState = 'loading';
+      image.src = url;
+    }
+  }
+  function schedule() { if (!pending) { pending = true; queueMicrotask(sync); } }
+  new MutationObserver(records => {
+    if (records.some(record => !(record.target instanceof Element) || !record.target.closest('[data-gldt-long],[data-gldt-short]'))) schedule();
+  }).observe(document.documentElement, {subtree:true, childList:true, attributes:true, attributeFilter:['src','srcset','href','value']});
+  window.addEventListener('resize', schedule, {passive:true});
+  document.addEventListener('DOMContentLoaded', schedule, {once:true});
+  schedule();
+})();
+
+</script>
