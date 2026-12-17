@@ -28,3 +28,11 @@ V obou popisech byly změněny pouze tři příslušné zdrojové adresy obrázk
 - Přehledy mají čtyři skutečné produktové obrázky včetně šejkru; dlouhý přehled má čtyři karty vedle sebe na počítači, dvě na řádek na telefonu. Krátký přehled má čtyři vedle sebe. Odstraněny popisné věty o barvě obalu a potlačeny zděděné pomlčky/odrážky. Žádný nový slib dárku nebo ceny.
 - Použit model gpt-6.1-sol pro HTML/CSS/JavaScript a testy; obrázky nejsou AI generované. Náklady na obrazovou generaci: 0 USD. Zdroj šejkru: první nativní obrázek samostatného produktu, ověřené productId 558.
 - Jde o předání zdrojů do GitHub main, nikoli změnu živého e-shopu.
+
+
+## Zadání 17. 12. 2026 — klasický balíček (fotka 6)
+- Přesná sestava již byla v repozitáři, proto nevzniká duplicitní produktová složka. Krátký i dlouhý popis nyní výslovně jmenují zahrnutý šejkr. Žádné slevové sdělení, cena nebo slib dárku nebyly přidány.
+- Zachována příchuť cappuccino z předchozího zadání a současné sestavy. Nová zpráva příchuť neurčuje; ostatní varianty nejsou tímto potvrzené.
+- Dřívější poznámka o neověřeném zahrnutí šejkru je překonána aktuálním výslovným seznamem zadavatele; 3 produkty + příslušenství jsou nyní i v prodejním textu.
+- Beze změny původní vzhled, piktogramy a pracovní benefitové věty. Výhrady k nim zůstávají platné: „Chutě pod kontrolou / Méně lákání mezi jídly“, „Delší pocit sytosti / Spokojenost po jídle na déle“ a „Podpora metabolismu“ nejsou tímto schválené pro celou kombinaci. Produktové info.md schválenou náhradní formulaci pro přesnou sestavu neobsahují; bezpečná identifikační alternativa: „3 produkty + šejkr“, „Shake cappuccino“, „Tobolky s berberinem“.
+- Aktuální kontrola veřejných zdrojů a mobil/desktop QA jsou v předávacím balíčku. Žádné uložení do Shoptetu, publikace produktu nebo úprava cen.
